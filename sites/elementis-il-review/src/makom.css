@@ -1,0 +1,690 @@
+/* The palette and landscape motif can be changed in the site editor. */
+.website.makom {
+  --copper: var(--accent);
+  --accentText: var(--inkAccent);
+  --sandLight: color-mix(in srgb, var(--paper) 74%, white);
+
+  font-weight: 365;
+}
+.makom
+  :is(
+    .intro,
+    .ecosystem,
+    .mission,
+    .statement,
+    .panels,
+    .article,
+    .points,
+    .posts,
+    .chapters,
+    .signup
+  ) {
+  --accentText: var(--inkAccent);
+}
+.makom
+  :is(
+    .split,
+    .carousel,
+    .nature,
+    .links,
+    .profiles,
+    .commitment,
+    .features,
+    .milestones
+  ) {
+  --accentText: var(--paper);
+}
+.makom .widget em,
+.makom .listLayout a:hover {
+  color: var(--accentText);
+}
+
+.website.makom {
+  --mast: clamp(96px, 9vw, 146px);
+  --sheet:
+    radial-gradient(ellipse 40% 85% at 54% 0%, #ffffffec, transparent),
+    radial-gradient(
+      ellipse 24% 94% at 19% 65%,
+      color-mix(in srgb, var(--dawn) 24%, transparent),
+      transparent
+    ),
+    linear-gradient(
+      104deg,
+      #f4ede0,
+      #eadcca 36%,
+      #f4ecde 65%,
+      #e9dac7 79%,
+      #faf5eb
+    );
+  --ochre:
+    radial-gradient(ellipse 55% 112% at 38% 103%, #fff, transparent),
+    radial-gradient(ellipse 32% 87% at 65% 13%, #c69559c9, transparent),
+    linear-gradient(
+      102deg,
+      #e6d6ba,
+      #d5b891 20%,
+      #e7d7bf 40%,
+      #cfa977 60%,
+      #ebdec5 77%,
+      #ccb090 89%,
+      #f1e7d3
+    );
+  --valley:
+    radial-gradient(ellipse 46% 68% at 64% 26%, #254934d9, transparent),
+    radial-gradient(ellipse 68% 66% at 18% 33%, #62974f, transparent 69%),
+    radial-gradient(ellipse 40% 60% at 0% 52%, #ece3b1, transparent),
+    linear-gradient(
+      170deg,
+      #aa8249,
+      #735535 16%,
+      #497245 36%,
+      #cebbad 70%,
+      #e7ded1
+    );
+  --woods:
+    radial-gradient(
+      ellipse 32% 105% at 24% 15%,
+      #c3ca9e 1%,
+      #b6be95ce 47%,
+      transparent 82%
+    ),
+    radial-gradient(ellipse 25% 77% at 48% 109%, #c2c999, transparent 80%),
+    radial-gradient(
+      ellipse 61% 87% at 52% 81%,
+      #84a170 5%,
+      #527b4ccc 56%,
+      transparent
+    ),
+    linear-gradient(
+      118deg,
+      #95a280,
+      var(--mountain) 21%,
+      #294834 63%,
+      var(--night)
+    );
+  --texture: url("/media/paper-grain.png");
+}
+.makom .opening {
+  background: var(--sheet);
+}
+.makom.landscapeTheme.leaving::after {
+  background: var(--valley);
+}
+.makom .opening img {
+  width: clamp(106px, 10.7vw, 236px);
+  filter: none;
+}
+.makom header,
+.makom header.solid {
+  background: color-mix(in srgb, #fbf6ec 91%, transparent);
+  color: var(--night);
+  text-shadow: none;
+  padding: 0 var(--edge);
+  height: var(--mast);
+  font-weight: 390;
+  backdrop-filter: blur(14px);
+}
+.makom header.overPhoto:not(.solid) {
+  background: linear-gradient(#13251fb0, transparent);
+  color: white;
+  text-shadow: 0 1px 7px #11211bbb;
+  backdrop-filter: none;
+}
+.makom header .brand {
+  width: clamp(39px, var(--logoSize), calc(var(--mast) * 0.42));
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+.makom header .brand img {
+  max-height: calc(var(--mast) * 0.81);
+  object-fit: contain;
+}
+
+.makom .join,
+.makom .signup .lineLink,
+.makom .giving .giftNext {
+  background: var(--night);
+  color: white;
+  font-weight: 430;
+  border: 0;
+  border-radius: 3em;
+  transition:
+    color 0.3s,
+    background 0.3s;
+}
+.makom .join {
+  padding: 0.71em 1.38em;
+  border: 1px solid transparent;
+}
+.makom header.overPhoto:not(.solid) .join {
+  background: #12261d22;
+  border-color: #ffffffbd;
+}
+.makom header.overPhoto:not(.solid) .join:hover {
+  background: #fffaf2;
+  color: var(--night);
+}
+.makom .join:hover,
+.makom .signup .lineLink:hover {
+  background: var(--inkAccent);
+  color: white;
+}
+
+.makom header nav a::after {
+  background: var(--copper);
+  height: 2px;
+}
+.makom .hero .track,
+.makom .hero .rail {
+  color: white;
+}
+.makom .hero .track {
+  font-weight: 155;
+}
+.makom .previewNote {
+  max-width: 22em;
+  line-height: 1.5;
+  color: var(--paper);
+}
+.makom .track b {
+  background: var(--copper);
+  width: 0.125em;
+  height: 0.125em;
+}
+
+.makom .hero .wash {
+  background-image: linear-gradient(
+    180deg,
+    #162f2480,
+    #19372d44 46%,
+    #19362d91 79%,
+    #0f241fc2
+  );
+  mix-blend-mode: normal;
+}
+
+.makom .filmTrigger span {
+  background: #17332952;
+  border: 1px solid #ffe6bfad;
+  color: var(--paper);
+}
+.makom .storyCard,
+.makom .person {
+  background-color: var(--sandLight);
+  color: var(--night);
+  border-radius: 12px;
+}
+.makom .storyCard a div {
+  border-radius: 6px;
+}
+.makom .menuArt {
+  background-color: var(--mountain);
+}
+.makom .menu .menuLinks a.current {
+  color: var(--inkAccent);
+}
+
+.makom footer .brand {
+  width: clamp(77px, 7.7vw, 156px);
+}
+.makom footer .brand img {
+  object-fit: contain;
+}
+
+.makom .slideLine {
+  text-shadow: 0 1px 5px #0007;
+}
+.makom .slideBg {
+  filter: brightness(0.68) saturate(0.85);
+}
+.makom .label::before {
+  height: 0.82em;
+  background: var(--copper);
+  border: 0;
+  border-radius: 99px;
+  width: 0.46em;
+  flex: none;
+}
+.makom
+  :is(
+    .mission .heading:not(:first-child),
+    .mission .text,
+    .folds .entry,
+    .posts .entry,
+    .article .button:first-child,
+    .contactForm .fields select,
+    .signup .fields input
+  ) {
+  border-color: color-mix(in srgb, currentColor 30%, transparent);
+}
+.makom .signup .fields :is(input, select) {
+  background: #fff6;
+  color: var(--night);
+  border-radius: 4px 4px 0 0;
+}
+.makom .contactForm input[type="checkbox"] {
+  accent-color: var(--inkAccent);
+}
+.makom .signup .lineLink::after,
+.makom .giving .giftNext::after {
+  display: none;
+}
+.makom .signup .contactForm h2 {
+  font-weight: 420;
+}
+.makom .signup .fields option {
+  color: var(--night);
+  background: var(--sandLight);
+}
+.makom .widget.heading {
+  font-weight: 285;
+}
+.makom .part.fundraiser {
+  color: #fff8e7;
+  background-color: var(--night);
+}
+.makom .giving {
+  --strong: var(--tint, #eddfbf);
+  --highlight: var(--tint, var(--copper));
+  font-weight: 360;
+}
+.makom .giving .giftNext {
+  background: var(--action, var(--paper));
+  color: var(--night);
+}
+.makom .giving .giftNext:hover {
+  background: white;
+}
+.makom .giving .giftIntro h2 {
+  font-weight: 205;
+}
+.makom .giving .giftIntro em,
+.makom .giftReview button {
+  color: var(--strong);
+}
+.makom .giving .sums button {
+  border-radius: 5px;
+}
+.makom .article .content {
+  padding-block-start: max(var(--pad), calc(var(--mast) + 36px));
+}
+.makom .signup .image img {
+  object-position: center;
+}
+.makom .wide video {
+  background: var(--night);
+}
+.makom .part:not(.hero) .lineLink {
+  border-color: color-mix(in srgb, currentColor 45%, transparent);
+}
+.makom .part .contactForm .lineLink {
+  border: 0;
+}
+.makom .person::backdrop {
+  background: #173329cb;
+}
+
+.makom
+  :is(
+    .opening,
+    .menuText,
+    footer,
+    .giving form,
+    .part:is(
+      .intro,
+      .nature,
+      .mission,
+      .statement,
+      .signup,
+      .ecosystem,
+      .makomQuote,
+      .article,
+      .panels,
+      .posts,
+      .points,
+      .links
+    )
+  ) {
+  isolation: isolate;
+}
+.makom :is(.menuText, footer, .giving form) {
+  position: relative;
+}
+.makom.landscapeTheme
+  :is(
+    .intro,
+    .mission,
+    .statement,
+    .ecosystem,
+    .menuText,
+    .signup,
+    .nature,
+    .giving form,
+    footer,
+    .makomQuote,
+    .article,
+    .panels,
+    .posts,
+    .points,
+    .links
+  )::before,
+.makom.landscapeTheme
+  :is(
+    .intro,
+    .mission,
+    .statement,
+    .ecosystem,
+    .menuText,
+    .signup,
+    .nature,
+    .giving form,
+    footer,
+    .makomQuote,
+    .article,
+    .panels,
+    .posts,
+    .points,
+    .links,
+    .opening
+  )::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.makom.landscapeTheme
+  :is(
+    .menuText,
+    .signup,
+    .mission,
+    .ecosystem,
+    .article,
+    .panels,
+    .posts,
+    .points
+  )::before {
+  background: var(--sheet);
+  opacity: 0.85;
+}
+.makom.landscapeTheme :is(.intro, .statement)::before {
+  background: var(--ochre);
+  opacity: 0.92;
+}
+.makom.landscapeTheme :is(.nature, .giving form, .links)::before {
+  background: var(--woods);
+  opacity: 0.34;
+}
+.makom.landscapeTheme .makomQuote::before {
+  background: var(--woods);
+  opacity: 0.92;
+}
+.makom.landscapeTheme footer::before {
+  background:
+    linear-gradient(#193a30d9, #173329dd),
+    url("/media/10.jpeg") center 56% / cover;
+  opacity: 0.72;
+}
+.makom.landscapeTheme
+  :is(
+    .intro,
+    .mission,
+    .statement,
+    .ecosystem,
+    .menuText,
+    .signup,
+    .nature,
+    .giving form,
+    footer,
+    .makomQuote,
+    .article,
+    .panels,
+    .posts,
+    .points,
+    .links,
+    .opening
+  )::after {
+  background: var(--texture);
+  opacity: calc(0.6 * var(--grain));
+  mix-blend-mode: overlay;
+}
+.makom.landscapeTheme
+  :is(
+    .opening,
+    .intro,
+    .statement,
+    .mission,
+    .signup,
+    .menuText,
+    .article,
+    .posts,
+    .points,
+    .ecosystem,
+    .panels
+  )::after {
+  mix-blend-mode: multiply;
+  opacity: calc(0.39 * var(--grain));
+}
+.makom.landscapeTheme :is(.makomQuote, .intro, .statement)::after {
+  opacity: calc(1.25 * var(--grain));
+  mix-blend-mode: overlay;
+}
+.makom .makomQuote .content {
+  min-height: clamp(410px, 56.25vw, 1080px);
+  place-items: center;
+}
+.makom .makomQuote .widget.heading {
+  font-size: var(--size, 12.1vw);
+  font-weight: 100;
+  line-height: 0.95;
+  letter-spacing: -0.012em;
+  white-space: pre-line;
+  text-wrap: balance;
+}
+.makom .intro {
+  --pad: 9vw;
+}
+.makom .intro .content {
+  grid-template-columns: 1fr 1.3fr;
+  grid-template-rows: 1fr auto 1fr;
+  gap: 2.2vw 7vw;
+  align-items: center;
+  padding-inline: 10vw;
+}
+.makom .intro .widget.image {
+  grid-column: 1;
+  grid-row: 1/4;
+  aspect-ratio: 0.53;
+  width: min(22vw, 460px);
+  border-radius: 999px;
+  justify-self: center;
+  margin: 0;
+}
+.makom .intro .widget:not(.image) {
+  grid-column: 2;
+  max-width: 100%;
+  text-indent: 0;
+}
+.makom .intro .label {
+  align-self: end;
+}
+.makom .intro .text {
+  align-self: start;
+  max-width: 30em;
+}
+.makom .intro .heading {
+  font-size: var(--size, clamp(30px, 3vw, 78px));
+  font-weight: 235;
+}
+.makom.landscapeTheme .menuArt {
+  background: var(--valley);
+}
+.makom.landscapeTheme .menuArt img {
+  height: 69%;
+  width: auto;
+  aspect-ratio: 0.53;
+  max-width: 80%;
+  border-radius: 999px;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+}
+.makom.landscapeTheme .menuArt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--texture);
+  opacity: calc(1.25 * var(--grain));
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.makom .menuText > a {
+  border-color: var(--inkAccent);
+}
+@media (max-width: 960px) {
+  .website.makom {
+    --mast: 84px;
+  }
+  .makom header .brand {
+    width: 33px;
+  }
+  .makom .join {
+    padding: 0.69em 1.15em;
+  }
+  .makom .menu .close {
+    top: 18px;
+  }
+}
+@media (max-width: 767px) {
+  .website.makom {
+    --mast: 80px;
+  }
+  .makom header .brand {
+    width: 32px;
+  }
+  .makom .menuText {
+    padding-top: 84px;
+  }
+  .makom .article .content {
+    padding-block-start: 106px;
+  }
+  .makom .intro {
+    --pad: 16vw;
+  }
+  .makom .intro .content {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    padding-inline: 8vw;
+    gap: 24px;
+  }
+  .makom .intro .widget:not(.image),
+  .makom .intro .widget.image {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .makom .intro .widget.image {
+    width: min(45vw, 235px);
+    margin-block-end: 5vw;
+  }
+  .makom .intro .widget.heading {
+    font-size: var(--mob, var(--size, clamp(27px, 6vw, 39px)));
+  }
+  .makom .makomQuote .content {
+    min-height: 62svh;
+  }
+  .makom .makomQuote .widget.heading {
+    font-size: var(--mob, var(--size, 12.35vw));
+    line-height: 1.12;
+    font-weight: 165;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .website.makom {
+    --mast: 58px;
+  }
+  .makom header .brand {
+    width: 23px;
+  }
+  .makom .join {
+    padding: 0.49em 0.98em;
+  }
+  .makom .menuText {
+    padding-top: 70px;
+  }
+}
+.makom .hero:is(.welcome,.cover) .heroBox {min-height:max-content;height:auto;min-height:100svh;padding-top:calc(var(--mast) + 42px)}
+.makom .hero:is(.welcome,.cover) .back img {object-position:50% 54%}
+.makom .hero:is(.welcome,.cover) .wash {background-image:linear-gradient(178deg,#192e224d,#19342a4a 35%,#112d24a3 74%,#0e211bd9)}
+.makom .hero:is(.welcome,.cover) .heroBody {margin-block:auto 6.5vh;gap:2.6vh}
+.makom .hero:is(.welcome,.cover) .heroBody .heading {font-weight:165;font-size:var(--size,min(6.5vw,11vh));line-height:1.04;letter-spacing:-.038em;max-width:90%;white-space:pre-line}
+.makom .hero.welcome .quote {font-size:var(--size,clamp(18px,1.62vw,32px));font-weight:345;line-height:1.42;letter-spacing:0;max-width:min(46vw,32em);text-wrap:pretty}
+.makom .intro .widget.text {white-space:pre-line}
+.makom .numbers .content {padding-block:8vw;gap:2.4vw}
+.makom .numbers .widget.text {margin:0;white-space:pre-line;line-height:1.55;padding-top:1.8em;border-top:1px solid var(--mountain);font-size:var(--size,clamp(16px,1.35vw,27px))}
+.makom .numbers .text em {display:inline-block;font-size:3.3em;line-height:1.2;letter-spacing:-.035em;font-weight:240;color:var(--inkAccent);unicode-bidi:plaintext;margin-block-end:.3em}
+.makom .supportQuote {background:var(--sheet);text-align:center}
+.makom .supportQuote .content {max-width:min(1100px,86vw);padding:9vw 0;justify-items:center}
+.makom .supportQuote .heading {font-size:var(--size,clamp(33px,4vw,86px));font-weight:230;line-height:1.17;text-wrap:balance}
+.makom .supportQuote .lineLink {gap:3em;font-weight:435}
+.makom .menuText .menuLinks {font-size:clamp(21px,2.3vw,46px);column-gap:1.5em}
+.makom .menuText .menuLinks a:last-child {font-size:.74em;line-height:1.25}
+.makom .menuText .contacts {margin-block:1em}
+.makom .previewNote{margin:0 0 1.5em}
+.makom .signup .lineLink:disabled {cursor:default;opacity:.75}
+.makom.landscapeTheme footer::before{background-image:linear-gradient(#193a30d9,#173329dd),url('/media/makom-14.jpg')}
+.makom .chapters article p {white-space:pre-line}
+.makom .hero .back {background-color:var(--night)}
+@media(min-width:961px) and (max-width:1280px){.makom header nav{gap:1.3vw;font-size:14px}}
+@media(max-width:1024px){.makom .numbers .content {grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw}}
+@media(max-width:767px){
+ .makom .hero:is(.welcome,.cover) .heroBody{margin-block-end:6vh;gap:3.2vh}
+ .makom .hero:is(.welcome,.cover) .heroBody .heading {font-size:var(--mob,var(--size,clamp(39px,10.9vw,68px)));line-height:1.03;font-weight:215;text-wrap:balance}
+ .makom .hero.welcome .quote{font-size:var(--mob,var(--size,clamp(16px,4.6vw,22px)));max-width:89%}
+ .makom .hero.welcome .back img{object-position:54% center}
+ .makom .supportQuote .content{padding-block:20vw}
+ .makom .menuText .menuLinks {gap:.7em 1em;font-size:clamp(17px,5vw,24px)}
+ .makom .menuText .menuLinks a:last-child{font-size:17px}
+ .makom .menuText{gap:3vh}
+ .makom .menuText .contacts{margin-block:0}
+ .makom .numbers .content{padding-block:16vw}
+ .makom .numbers .widget.text {font-size:var(--mob,var(--size,15px))}
+ .makom .numbers .text em{font-size:clamp(27px,7.7vw,52px)}
+}
+@media(max-width:358px){.makom .numbers .content{grid-template-columns:1fr}}
+@media(max-height:560px) and (orientation:landscape){
+ .makom .hero:is(.welcome,.cover) .heroBody .heading {font-size:var(--mob,var(--size,8.9vh))}
+ .makom .hero.welcome .quote{max-width:78%;font-size:var(--mob,var(--size,15px))}
+ .makom .hero:is(.welcome,.cover) .heroBox{padding-top:78px}
+}
+.makom .footLinks,.makom .menuLinks {grid-template-columns: repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto)}
+.makom .footLinks a,.makom .menuLinks a {max-width:100%;text-wrap:balance}
+.makom .footLinks {gap:.65em 2.5vw}
+.makom .menuText .menuLinks{width:100%;gap:.5em 1.4em}
+@media(min-width:961px){.makom footer{grid-template-columns:.55fr 1fr 1.5fr}}
+@media(max-width:767px){.makom .menuText .menuLinks {font-size:clamp(18px,5.6vw,28px)}}
+
+/* Anchor touch playback in the bottom rail, clear of the headline. */
+@media (hover: none), (pointer: coarse) {
+  .makom .hero .heroBox:has(.filmTrigger) .rail {
+    min-height: 72px;
+    padding-block: 10px;
+    align-items: center;
+  }
+  .makom .hero .heroBox:has(.filmTrigger) .rail > button:last-child {
+    display: none;
+  }
+  .makom .hero .heroBox:has(.filmTrigger) .rail > div {
+    position: absolute;
+    right: 50%;
+    transform: translateX(50%);
+    width: calc(100% - 96px);
+  }
+  .makom .hero .heroBox .filmTrigger span {
+    inset: auto auto 14px var(--edge);
+    transform: none !important;
+    width: 44px;
+    height: 44px;
+    opacity: 1;
+  }
+}

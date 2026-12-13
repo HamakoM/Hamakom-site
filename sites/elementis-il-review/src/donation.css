@@ -1,0 +1,311 @@
+.part.fundraiser .content {
+  padding-inline: 0;
+}
+.widget.donation {
+  container-type: inline-size;
+  white-space: normal;
+  min-width: 0;
+  width: 100%;
+}
+.giving {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--soft, transparent);
+  border-radius: var(--round, 0);
+  overflow: hidden;
+  font-size: var(--size, clamp(16px, 1.24cqw, 23px));
+  line-height: 1.4;
+  --rule: color-mix(in srgb, currentColor 34%, transparent);
+  --highlight: var(--tint, var(--accent));
+  --strong: color-mix(in srgb, var(--highlight) 84%, var(--fg));
+}
+.giftImage {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  overflow: hidden;
+  display: block;
+}
+.giftImage img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition:
+    scale 1.75s var(--ease),
+    transform 1.25s var(--ease);
+}
+.giftImage:hover img {
+  transform: scale(1.035);
+}
+.giving form {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 7cqw min(9cqw, 170px);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.25em;
+}
+.fundraiser .giving form {
+  min-height: min(92svh, 77vw);
+}
+.giftIntro .label {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  font-size: 0.86em;
+  margin-bottom: 2.7em;
+}
+.giftIntro h2 {
+  font-family: var(--title);
+  line-height: 1.12;
+  font-size: clamp(36px, 4.3cqw, 90px);
+  letter-spacing: -0.035em;
+}
+.giftIntro h2 em {
+  color: var(--highlight);
+}
+.giftIntro p {
+  margin-top: 0.95em;
+  max-width: 23em;
+  text-wrap: pretty;
+}
+.giving .freq,
+.giving .sums {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.giving .freq button {
+  position: relative;
+  border-block: 1px solid var(--rule);
+  justify-content: start;
+  padding: 1em 0;
+  gap: 0.65em;
+  min-height: 48px;
+  transition: color 0.35s;
+}
+.giving .freq button:after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--highlight);
+  transform-origin: right;
+  transform: scaleX(0);
+  transition: transform 0.5s var(--ease);
+}
+.giving .freq button[aria-pressed="true"]:after,
+.giving .freq button:hover:after {
+  transform: scaleX(1);
+}
+.giving .freq i {
+  width: 0.83em;
+  height: 0.83em;
+  flex: none;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.giving .freq i:after {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  background: currentColor;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.4s var(--ease);
+}
+.giving .freq button[aria-pressed="true"] i:after {
+  transform: scale(1);
+}
+.giving .freq button[aria-pressed="true"] {
+  color: var(--strong);
+}
+.giftNote {
+  font-size: 0.84em;
+  opacity: 0.82;
+  min-height: 3em;
+  padding-block: 0.95em 0;
+  animation: giftIn 0.48s var(--ease);
+}
+.giving .sums {
+  grid-template-columns: repeat(var(--num, 4), minmax(0, 1fr));
+  gap: 0.58em;
+  margin-top: 1.5em;
+}
+.giving .sums button {
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  min-height: clamp(46px, 3.9cqw, 80px);
+  padding: 0.55em 0.2em;
+  transition:
+    background 0.35s,
+    color 0.35s,
+    border-color 0.35s;
+}
+.giving .sums button:hover {
+  border-color: currentColor;
+}
+.giving .sums button[aria-pressed="true"] {
+  border-color: var(--highlight);
+  color: var(--strong);
+  background: color-mix(in srgb, var(--highlight) 9%, transparent);
+}
+.giving .giftNext {
+  display: flex;
+  width: 100%;
+  padding: 1em 1.3em;
+  min-height: 50px;
+  background: var(--action, var(--fg));
+  color: var(--bg);
+  border: 0;
+  transition: background 0.45s;
+}
+.giving .giftNext:hover {
+  background: var(--highlight);
+}
+.giftSecure,
+.paymentMarks,
+.giftFoot small,
+.customGift {
+  display: flex;
+  align-items: center;
+  gap: 0.65em;
+}
+.giftSecure {
+  margin-top: 1.35em;
+  justify-content: space-between;
+  color: color-mix(in srgb, currentColor 83%, transparent);
+}
+.giftFoot small {
+  font-size: 0.77em;
+}
+.giftFoot small svg {
+  stroke-width: 1.35;
+  width: 1.15em;
+  height: 1.15em;
+}
+.paymentMarks {
+  gap: 1.1em;
+  mix-blend-mode: screen;
+  opacity: 0.72;
+}
+.paymentMarks img {
+  width: auto;
+  height: 1em;
+  max-width: 3.7em;
+  object-fit: contain;
+  filter: grayscale(1) invert(1);
+  mix-blend-mode: screen;
+}
+.customGift input {
+  width: 6em;
+  flex: auto;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  padding: 0.55em;
+  min-width: 0;
+}
+.customGift {
+  margin: 1em 0 0.1em;
+}
+.giftReview {
+  border-block: 1px solid var(--rule);
+  padding: 1.75em 0;
+  display: grid;
+  gap: 1.6em;
+  justify-items: start;
+  animation: giftIn 0.55s var(--ease);
+}
+.giftReview strong {
+  font-size: 1.42em;
+  font-weight: inherit;
+}
+.giftReview button {
+  color: var(--highlight);
+}
+@keyframes giftIn {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+.website:not(.editing) .fundraiser .donation.reveal:not(.seen) {
+  transform: none;
+}
+.website:not(.editing) .donation.reveal:not(.seen) .giftImage img {
+  scale: 1.15;
+}
+.website:not(.editing) .donation.reveal.seen .giftIntro > * {
+  animation: lines var(--speed) var(--ease) both;
+}
+.website:not(.editing) .donation.reveal.seen .giftIntro h2 {
+  animation-delay: 0.1s;
+}
+.website:not(.editing) .donation.reveal.seen .giftIntro p {
+  animation-delay: 0.19s;
+}
+@container (max-width:1100px) {
+  .giving form {
+    padding: 7cqw 5.5cqw;
+  }
+  .giftNote {
+    min-height: 3.75em;
+  }
+}
+@container (max-width:800px) {
+  .giving {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--mob, 16px);
+  }
+  .giving .giftImage {
+    width: 100%;
+    height: clamp(200px, 61cqw, 390px);
+  }
+  .giving form {
+    padding: 12cqw 8cqw;
+    gap: 1.7em;
+  }
+  .giftIntro h2 {
+    font-size: clamp(39px, 10.65cqw, 56px);
+  }
+  .giftIntro .label {
+    margin-bottom: 1.8em;
+  }
+  .giftNote,
+  .giftIntro p {
+    min-height: 0;
+    text-wrap: balance;
+  }
+  .giving .freq button {
+    font-size: 0.95em;
+  }
+  .giving .sums {
+    gap: 0.42em;
+  }
+  .giving .sums button {
+    font-size: 0.94em;
+  }
+}
+@container (max-width:365px) {
+  .giving form {
+    padding-inline: 5cqw;
+  }
+  .giving .freq button {
+    font-size: 0.9em;
+  }
+  .giving .sums button {
+    font-size: 0.86em;
+  }
+  .paymentMarks {
+    gap: 0.7em;
+  }
+}

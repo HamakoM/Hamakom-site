@@ -1,0 +1,2423 @@
+{
+  "previewNote": "תצוגה מקדימה בלבד",
+  "brandStyle": true,
+  "landscape": true,
+  "grain": 26,
+  "lightLogo": "/media/makom-line.svg",
+  "night": "#1c332b",
+  "mountain": "#527165",
+  "paper": "#d6c9ac",
+  "dawn": "#b39b86",
+  "inkAccent": "#8d412e",
+  "privacyTitle": "פרטיות ותנאים",
+  "policyLink": "/privacy-terms",
+  "toTop": "חזרה למעלה",
+  "rights": "כל הזכויות שמורות",
+  "socialTitle": "עקבו אחרינו",
+  "headerHeight": 100,
+  "logoWidth": 4.2,
+  "smooth": true,
+  "transitionMs": 560,
+  "showSocial": true,
+  "showContacts": true,
+  "showFooter": true,
+  "showHeader": true,
+  "showJoin": true,
+  "burgerTitle": "פתיחת תפריט",
+  "scrollDown": "גלילה למטה",
+  "playFilm": "צפייה בסרט המלא",
+  "pageMask": "#d6c9ac",
+  "menuBg": "#f8f5ee",
+  "menuColor": "#1c332b",
+  "footerBg": "#1c332b",
+  "footerColor": "#f8f5ee",
+  "joinTarget": "#donate",
+  "speed": 1,
+  "loadLogo": true,
+  "Instagram": "https://www.instagram.com/hamakom_hodu/",
+  "Facebook": "https://www.facebook.com/profile.php?id=61571509557363",
+  "WhatsApp": "",
+  "TikTok": "",
+  "YouTube": "",
+  "logo": "/media/makom.svg",
+  "name": "המקום",
+  "bg": "#f8f5ee",
+  "color": "#1c332b",
+  "accent": "#da532c",
+  "font": "Plinko Fs",
+  "headingFont": "Plinko Fs",
+  "email": "india@hamakom.ngo",
+  "phone": "",
+  "contact": "כתבו לנו",
+  "join": "לתרומה",
+  "explore": "גלו את המקום",
+  "customFont": "",
+  "pages": [
+    {
+      "id": "fdc9eb23-85fc-44ce-8665-7ca1aa9fd988",
+      "name": "ראשי",
+      "slug": "",
+      "image": "/media/makom-14.jpg",
+      "nav": false,
+      "menu": true,
+      "sections": [
+        {
+          "id": "a1e6828f-28bc-4592-a3df-5004b34bba58",
+          "name": "ראשי",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "7872225a-966b-412d-9445-cbc5bceb6b86",
+              "type": "heading",
+              "text": "הטראומה לא נשארת בישראל.\nגם העזרה לא צריכה להישאר שם.",
+              "font": "Plinko Fs",
+              "weight": "100"
+            },
+            {
+              "id": "34846e90-cf7b-4c1c-a234-fb94f38c8693",
+              "type": "quote",
+              "text": "אלפי ישראלים מתמודדים עם השלכות המלחמה, אירועי הטרור וה־7 באוקטובר, גם כשהם רחוקים אלפי קילומטרים מהבית. עמותת ״המקום״ מעניקה סיוע נפשי ראשוני, תמיכה מקצועית ומרחב בטוח לישראלים המתמודדים עם מצוקה נפשית בחו״ל."
+            },
+            {
+              "id": "37c62536-1027-460d-a936-7ce8b51af3ce",
+              "type": "text",
+              "text": "המקום · סיוע נפשי לישראלים בחו״ל"
+            }
+          ],
+          "poster": "/media/makom-14.jpg",
+          "video": "/uploads/4f308a19b2b1bcd19e428e53e1d65a27.mp4",
+          "shade": 15,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "welcome",
+          "mobileVideo": ""
+        },
+        {
+          "id": "675d54b7-5428-4e2b-a22c-8dc67fd0e508",
+          "name": "למה אנחנו כאן",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "70a23f5e-4bf7-4d19-9d43-05bac5fa2f12",
+              "type": "image",
+              "src": "/media/makom-2.jpg",
+              "alt": "למה אנחנו כאן"
+            },
+            {
+              "id": "6af56833-5608-44d5-9212-720cf8dd0a82",
+              "type": "label",
+              "text": "למה אנחנו כאן"
+            },
+            {
+              "id": "5b014def-0750-49f3-ac94-c4328f99011f",
+              "type": "heading",
+              "text": "גם אלפי קילומטרים מהבית, מגיע להם לדעת שיש למי לפנות."
+            },
+            {
+              "id": "c71a5848-350e-40af-8be4-54d0fc6b7700",
+              "type": "text",
+              "text": "חלק מהישראלים יוצאים מישראל כדי להתרחק מהמציאות ומהחוויות הקשות.\n\nדווקא בסביבה החדשה, כשהם רחוקים מהציפיות ומהתפקידים שהכירו בארץ, חלקם מצליחים להוריד מגננות ולבקש עזרה.\n\nאבל הריחוק מהמשפחה, מהקהילה וממערכות התמיכה עלול להשאיר אותם בלי כתובת.\n\nכאן בדיוק אנחנו נכנסים לתמונה."
+            }
+          ]
+        },
+        {
+          "id": "1cafbcbc-860d-454b-9f1e-8183313720e9",
+          "name": "התמיכה שלכם",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "f662a37a-d894-4684-8fb9-54ef5677bb47",
+              "type": "heading",
+              "text": "״ברגע שנחתתי בהודו, כל מה שהדחקתי מהמילואים התפוצץ לי בפנים. מזל שהייתם שם.״"
+            },
+            {
+              "id": "a82b32d2-4294-42a0-baad-d29644b73771",
+              "type": "text",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם."
+            },
+            {
+              "id": "fb6d991b-fb52-4fef-b0ec-72ddb9b2bdaf",
+              "type": "button",
+              "text": "לתרומה לעמותה",
+              "href": "#donate"
+            }
+          ],
+          "columns": 1,
+          "padding": 70,
+          "gap": 24,
+          "layout": "supportQuote"
+        },
+        {
+          "id": "8504dbdd-938e-4ab3-993d-88a95dfee004",
+          "name": "המקום שלהם",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "ae655768-7218-487f-bbbd-c9e1d3223762",
+              "type": "marquee",
+              "text": "המקום שלהם להיות.",
+              "duration": 28
+            },
+            {
+              "id": "b0db33e5-29a4-44ba-8fb6-64de29b53e8b",
+              "type": "text",
+              "text": "מאז שהתחלנו לפעול, פגשנו אלפי ישראלים שנמצאו רחוק מהבית והתמודדו עם מה שקיוו להשאיר מאחור. כל מפגש, שיחה והפניה הם הזדמנות לתת למישהו כתובת, תמיכה ודרך להמשיך מכאן."
+            },
+            {
+              "id": "c0b3d70e-5434-4517-b9b5-6b159a132f87",
+              "type": "text",
+              "text": "כי לא כל קושי מסתיים בחילוץ, ולא צריך להגיע לקצה כדי לקבל עזרה. לפעמים להיות שם בזמן הנכון, עם האדם הנכון, עושה את כל ההבדל."
+            }
+          ],
+          "columns": 2,
+          "padding": 70,
+          "gap": 24,
+          "layout": "nature",
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "73219eff-05b0-4d4a-ad93-2a96c16c6b28",
+          "name": "מה אנחנו עושים",
+          "type": "slides",
+          "widgets": [
+            {
+              "id": "d4ae8fe4-4da1-4630-bec6-7f5ba3250c7d",
+              "type": "slide",
+              "title": "המקום להיות בו",
+              "text": "הזדמנות להוריד מגננות",
+              "src": "/media/makom-19.jpg",
+              "href": "/what-we-do/space"
+            },
+            {
+              "id": "130db8c3-da6f-49fe-8486-05143a44b8ed",
+              "type": "slide",
+              "title": "המקום להיפגש ולעבד",
+              "text": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים.",
+              "src": "/media/makom-4.jpg",
+              "href": "/what-we-do/groups"
+            },
+            {
+              "id": "761235fa-5f1f-4b46-8486-159d52b84b99",
+              "type": "slide",
+              "title": "המקום לדבר",
+              "text": "לפעמים צריך פשוט מישהו שיקשיב.",
+              "src": "/media/makom-9.jpg",
+              "href": "/what-we-do/talk"
+            },
+            {
+              "id": "694321be-72cb-434c-99c9-7111cad7fc3c",
+              "type": "slide",
+              "title": "המקום להמשיך מכאן",
+              "text": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז.",
+              "src": "/media/makom-14.jpg",
+              "href": "/what-we-do/continuity"
+            }
+          ],
+          "hint": "המשיכו בגלילה"
+        },
+        {
+          "id": "16a16e70-136a-4d5e-913d-c928d956a214",
+          "name": "ההשפעה שלנו",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "7fce1de0-0513-4872-ad0b-60e94a044bae",
+              "type": "text",
+              "text": "*9,500+*\nישראלים שקיבלו מענה וכלים להתמודדות\nסדנאות, קבוצות ומפגשים שמאפשרים לעבד חוויות, לקבל כלים להתמודדות ולפגוש אנשים שמבינים."
+            },
+            {
+              "id": "4d45719e-d06c-4d4b-8d4f-dec81620dc41",
+              "type": "text",
+              "text": "*כ־950*\nשיחות אישיות עם אנשי מקצוע\nהזדמנויות לקבל הקשבה, תמיכה והכוונה מעובדים ועובדות סוציאליים העוסקים בטראומה."
+            },
+            {
+              "id": "7829be05-bcde-4ec9-a8b8-4361335bde68",
+              "type": "text",
+              "text": "*200+*\nחיבורים להמשך טיפול\nאנשים שקיבלו סיוע בחיבור לגורמי טיפול בישראל ובחו\"ל, כדי שהמענה לא יסתיים במרכז."
+            },
+            {
+              "id": "f3326185-036e-4c2c-81fb-666a846ff7da",
+              "type": "text",
+              "text": "*1 מתוך 3*\nהראה סימנים של פוסט־טראומה\nתזכורת לכך שמאחורי הטיול יכולים להסתתר קשיים נפשיים משמעותיים. ממצא ממחקר בקרב 109 משתתפים במרכזים בהודו."
+            }
+          ],
+          "columns": 4,
+          "padding": 70,
+          "gap": 24,
+          "layout": "numbers",
+          "anchor": "numbers"
+        },
+        {
+          "id": "93ef2465-8605-44ca-aa62-d88b37dfe1d0",
+          "name": "גלו את המקום",
+          "type": "links",
+          "widgets": [
+            {
+              "id": "5a7a6169-6828-47c9-aac3-028c8fd71ae4",
+              "type": "item",
+              "title": "מה אנחנו עושים",
+              "href": "/what-we-do",
+              "src": "/media/makom-19.jpg"
+            },
+            {
+              "id": "30ca55bc-47ba-4bf5-b2a9-6b23a6311378",
+              "type": "item",
+              "title": "הסיפור שלנו",
+              "href": "/the-story",
+              "src": "/media/makom-9.jpg"
+            },
+            {
+              "id": "eb7e800a-3b1b-4653-b248-359ad8ce8769",
+              "type": "item",
+              "title": "ההשפעה שלנו",
+              "href": "/impact",
+              "src": "/media/makom-2.jpg"
+            },
+            {
+              "id": "bc442ae4-26bf-4aef-92f6-0ee572606b70",
+              "type": "item",
+              "title": "הרצאות ופעילויות",
+              "href": "/activities",
+              "src": "/media/makom-17.jpg"
+            },
+            {
+              "id": "7af4ef04-a7ad-4473-b002-df6c07c45ecd",
+              "type": "item",
+              "title": "יצירת קשר",
+              "href": "/contact",
+              "src": "/media/makom-8.jpg"
+            }
+          ],
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "e0f4d207-ccfe-45f9-b838-161d186f3cdc",
+          "name": "מרחב לסיוע",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "c6964f4c-36a9-46a1-a1e8-eff12249f3b5",
+              "type": "heading",
+              "text": "מרחב לסיוע\nגם בקצה העולם"
+            }
+          ],
+          "columns": 1,
+          "padding": 70,
+          "gap": 24,
+          "layout": "makomQuote",
+          "anchor": "makom",
+          "align": "center",
+          "bg": "#1c332b",
+          "color": "#ffffff"
+        },
+        {
+          "id": "5be2ac2f-0b52-42e6-b2b1-0530550b3e46",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "99d4fec0-0055-441c-a4fb-100c0dbb0b7f",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "c5e916cf-eefb-4587-98a1-29467aa6b1a4",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "0f3e674c-db85-49d2-9dd5-ffabfd9a657a",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "f3bbd3c3-2157-41e7-84ab-cf72165e6a5b",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "4d6d1308-5e7b-4c4a-a196-e25e1fb9b9e8",
+      "name": "מה אנחנו עושים",
+      "slug": "what-we-do",
+      "image": "/media/makom-19.jpg",
+      "nav": true,
+      "menu": true,
+      "sections": [
+        {
+          "id": "be6369b3-a1e2-425d-aef0-c33686758ef8",
+          "name": "מה אנחנו עושים",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "f3ada1ac-72c6-472a-8bf3-36cb028e2005",
+              "type": "heading",
+              "text": "המקום להיות בו, כשכל מה שהם עברו עדיין איתם."
+            },
+            {
+              "id": "748ec35f-2b67-4365-8e9c-865df08fee9a",
+              "type": "text",
+              "text": "מה אנחנו עושים"
+            }
+          ],
+          "poster": "/media/makom-19.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "1c0c5179-fe02-48f6-9e8d-74cae8686069",
+          "name": "ארבעה מענים",
+          "type": "chapters",
+          "widgets": [
+            {
+              "id": "b6a18c06-172c-469e-bb6c-efb849e06bb5",
+              "type": "card",
+              "title": "המקום להיות בו",
+              "text": "הזדמנות להוריד מגננות\n\nמקום נגיש, בלי תיאום מראש, להכיר אנשים שעברו חוויות דומות, לשתות קפה, לדבר ולהרגיש שייכים. המקום מאפשר לעצור לרגע, להוריד מגננות ולדעת שיש סביבכם אנשים שמבינים.",
+              "src": "/media/makom-19.jpg",
+              "alt": "המקום להיות בו",
+              "sub": "הזדמנות להוריד מגננות",
+              "href": "/what-we-do/space",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": "",
+              "anchor": "space"
+            },
+            {
+              "id": "9d72765f-209f-4297-aa60-a251078f6395",
+              "type": "card",
+              "title": "המקום להיפגש ולעבד",
+              "text": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים.\n\nסדנאות חוסן, מפגשים קבוצתיים, עיבוד חוויות, יוגה רגישה לטראומה וכלים להתמודדות. הזדמנות לדבר, לשתף ולפגוש אנשים שלא צריך להסביר להם הכול.",
+              "src": "/media/makom-4.jpg",
+              "alt": "המקום להיפגש ולעבד",
+              "sub": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים.",
+              "href": "/what-we-do/groups",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": "",
+              "anchor": "groups"
+            },
+            {
+              "id": "56772f20-2f1b-419e-a8f1-80f56be22f59",
+              "type": "card",
+              "title": "המקום לדבר",
+              "text": "לפעמים צריך פשוט מישהו שיקשיב.\n\nשיחות אישיות אחד על אחד עם עובדות ועובדים סוציאליים העוסקים בטראומה. מרחב אישי לשתף במה שעובר עליכם, לקבל תמיכה, הכוונה וסיוע בהתמודדות עם הקשיים שעולים בדרך.",
+              "src": "/media/makom-9.jpg",
+              "alt": "המקום לדבר",
+              "sub": "לפעמים צריך פשוט מישהו שיקשיב.",
+              "href": "/what-we-do/talk",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": "",
+              "anchor": "talk"
+            },
+            {
+              "id": "95e8539a-bc3e-4b7f-a516-31c51e26abdc",
+              "type": "card",
+              "title": "המקום להמשיך מכאן",
+              "text": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז.\n\nכשנדרש מענה נוסף, אנחנו מסייעים בחיבור לגורמי טיפול מתאימים, לאפשרויות טיפול מרחוק ולהמשך טיפול בישראל, באמצעות רשת השותפים המקצועיים שלנו.",
+              "src": "/media/makom-14.jpg",
+              "alt": "המקום להמשיך מכאן",
+              "sub": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז.",
+              "href": "/what-we-do/continuity",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": "",
+              "anchor": "continuity"
+            }
+          ]
+        },
+        {
+          "id": "089a219b-7936-496b-86cf-f1e8f12dd746",
+          "name": "התמיכה שלכם",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "009b7ab5-0dea-4a8f-8095-ea6fa3081a75",
+              "type": "heading",
+              "text": "״ברגע שנחתתי בהודו, כל מה שהדחקתי מהמילואים התפוצץ לי בפנים. מזל שהייתם שם.״"
+            },
+            {
+              "id": "469b668a-f012-4083-9165-3b1252dce85f",
+              "type": "text",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם."
+            },
+            {
+              "id": "79a3fdc2-a49e-4115-ab78-2a2e225fea70",
+              "type": "button",
+              "text": "לתרומה לעמותה",
+              "href": "#donate"
+            }
+          ],
+          "columns": 1,
+          "padding": 70,
+          "gap": 24,
+          "layout": "supportQuote"
+        },
+        {
+          "id": "2d9ff492-2967-4b7a-b990-85d617d622ee",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "c29912ff-64d7-49c7-b7ac-e4f963ffadca",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "c9803d13-6a1a-47b9-af7f-7c37bacbb23e",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "303d5fdf-8693-4eb8-8d77-51ffb6756041",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "fb05f033-565b-4ba6-a68c-320c45b1ee8e",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "1b535b83-5e1c-48d7-ad57-c9959eef4db8",
+      "name": "הסיפור שלנו",
+      "slug": "the-story",
+      "image": "/media/makom-9.jpg",
+      "nav": true,
+      "menu": true,
+      "sections": [
+        {
+          "id": "2613314e-93a5-42ad-8f0a-e25b48a79edd",
+          "name": "הסיפור שלנו",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "b6bcf4bb-66bc-4625-8d34-a25675e11f2f",
+              "type": "heading",
+              "text": "הסיפור שלנו"
+            },
+            {
+              "id": "d309f302-637a-4269-be40-61b6d070d53c",
+              "type": "text",
+              "text": "איך נולד המקום"
+            }
+          ],
+          "poster": "/media/makom-9.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "69a8fdc0-d722-456d-b7d6-0075f6caf5a0",
+          "name": "הדרך שלנו",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "8f04afcb-0bae-4ee0-b007-e04846061920",
+              "type": "image",
+              "src": "/media/makom-3.jpg",
+              "alt": "הדרך שלנו"
+            },
+            {
+              "id": "730189fe-8c97-4096-b223-4510b2a3e8eb",
+              "type": "label",
+              "text": "הדרך שלנו"
+            },
+            {
+              "id": "f053016c-6436-4d23-98f2-674bcecebd56",
+              "type": "heading",
+              "text": "המרחק מהבית יכול לאפשר שיחה ראשונה."
+            },
+            {
+              "id": "2223fdbb-fc5a-42d9-9054-9fc8a27fb48f",
+              "type": "text",
+              "text": "חלק מהישראלים יוצאים מישראל כדי להתרחק מהמציאות ומהחוויות הקשות. דווקא בסביבה החדשה, כשהם רחוקים מהציפיות ומהתפקידים שהכירו בארץ, חלקם מצליחים להוריד מגננות ולבקש עזרה.\n\nאבל הריחוק מהמשפחה, מהקהילה וממערכות התמיכה עלול להשאיר אותם בלי כתובת. כאן בדיוק אנחנו נכנסים לתמונה."
+            }
+          ]
+        },
+        {
+          "id": "b61904df-5bbe-418e-be7a-74880e501435",
+          "name": "מייסדים וצוות",
+          "type": "split",
+          "widgets": [
+            {
+              "id": "7e6a4a7d-3dfa-4a25-a352-a1f8bc8ebd98",
+              "type": "image",
+              "src": "/media/makom-10.jpg",
+              "alt": "מייסדים וצוות"
+            },
+            {
+              "id": "63c2eced-fd90-45a8-9a9b-45dfd9ced55c",
+              "type": "label",
+              "text": "מייסדים וצוות"
+            },
+            {
+              "id": "d3dd5300-ee40-4ba3-baa4-81029da61684",
+              "type": "heading",
+              "text": "אנשי מקצוע שפוגשים את המטיילים בדרך"
+            },
+            {
+              "id": "937f82d3-f2e9-4758-a48b-080439ebb128",
+              "type": "text",
+              "text": "העובדים הסוציאליים חזי שוחט ותמר פרידמן הם ממייסדי העמותה. חזי מוביל את תחומי השותפויות והמחקר ותמר אחראית על הניהול המקצועי. אורי רון־עמית, יזם חברתי ואיש חינוך, הוא מנכ״ל העמותה.\n\nהעמותה פועלת לזכרו של רון אפרימי וברוח הדרך שבה דאג לאנשים סביבו."
+            },
+            {
+              "id": "c1ccdd6b-b0c7-4bb6-899c-dd87ca9d0a5a",
+              "type": "button",
+              "text": "לזכר סרן (מיל׳) רון אפרימי ז״ל",
+              "href": "/ron"
+            }
+          ],
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "ff9bb627-3698-43a6-ac60-e93526b7bbbd",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "f9f4d518-d98f-4059-9302-bea043a78520",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "20472012-b15c-4ae1-a963-2861fa407729",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "97115088-ed11-4324-a9bf-db1c8d0c178e",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "af5eb857-f710-445d-a248-6e7e43c5704f",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "973f0c11-6a0c-4afc-a3f9-f048e5352e68",
+      "name": "ההשפעה שלנו",
+      "slug": "impact",
+      "image": "/media/makom-2.jpg",
+      "nav": true,
+      "menu": true,
+      "sections": [
+        {
+          "id": "2f22509a-163c-41ae-8144-d290caaf52e5",
+          "name": "ההשפעה שלנו",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "c267f031-e7ca-4489-89fd-2ff5a8bba37a",
+              "type": "heading",
+              "text": "ההשפעה שלנו"
+            },
+            {
+              "id": "4fce7dc9-fddf-4c94-8946-5fc03a0b6c34",
+              "type": "text",
+              "text": "אנשים, שיחות וקשרים להמשך הדרך"
+            }
+          ],
+          "poster": "/media/makom-2.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "18846621-3214-418f-9ef0-2af54b90900c",
+          "name": "ההשפעה שלנו",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "c8fc79d7-3995-4e25-89b8-ab2ad2a332ab",
+              "type": "text",
+              "text": "*9,500+*\nישראלים שקיבלו מענה וכלים להתמודדות\nסדנאות, קבוצות ומפגשים שמאפשרים לעבד חוויות, לקבל כלים להתמודדות ולפגוש אנשים שמבינים."
+            },
+            {
+              "id": "780f861f-6992-4e9a-8512-4b751ed37549",
+              "type": "text",
+              "text": "*כ־950*\nשיחות אישיות עם אנשי מקצוע\nהזדמנויות לקבל הקשבה, תמיכה והכוונה מעובדים ועובדות סוציאליים העוסקים בטראומה."
+            },
+            {
+              "id": "5c3e5a91-52f7-494c-9474-3012e39072c8",
+              "type": "text",
+              "text": "*200+*\nחיבורים להמשך טיפול\nאנשים שקיבלו סיוע בחיבור לגורמי טיפול בישראל ובחו\"ל, כדי שהמענה לא יסתיים במרכז."
+            },
+            {
+              "id": "954a5d45-875e-49e9-8b9b-21620255f0a9",
+              "type": "text",
+              "text": "*1 מתוך 3*\nהראה סימנים של פוסט־טראומה\nתזכורת לכך שמאחורי הטיול יכולים להסתתר קשיים נפשיים משמעותיים. ממצא ממחקר בקרב 109 משתתפים במרכזים בהודו."
+            }
+          ],
+          "columns": 4,
+          "padding": 70,
+          "gap": 24,
+          "layout": "numbers",
+          "anchor": "numbers"
+        },
+        {
+          "id": "7c144160-a6b6-43a2-aa73-ba5289e17c80",
+          "name": "מאחורי המספרים",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "91e4494a-d72d-4a3e-99b9-f37cd9f61bad",
+              "type": "image",
+              "src": "/media/makom-8.jpg",
+              "alt": "מאחורי המספרים"
+            },
+            {
+              "id": "d27020c9-372a-456a-b31f-c8051301cd8e",
+              "type": "label",
+              "text": "מאחורי המספרים"
+            },
+            {
+              "id": "f2a9c11a-b924-4006-a173-0b9b7b3ef6c3",
+              "type": "heading",
+              "text": "המקום שלהם להיות."
+            },
+            {
+              "id": "1f9ff6fd-6c4d-4121-9e5b-affefed84404",
+              "type": "text",
+              "text": "מאז שהתחלנו לפעול, פגשנו אלפי ישראלים שנמצאו רחוק מהבית והתמודדו עם מה שקיוו להשאיר מאחור. כל מפגש, שיחה והפניה הם הזדמנות לתת למישהו כתובת, תמיכה ודרך להמשיך מכאן."
+            }
+          ]
+        },
+        {
+          "id": "e8d2da87-8e99-4643-94b6-5a4563d3ff36",
+          "name": "התמיכה שלכם",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "a710a2a7-e41b-4820-8419-7fa2672161ba",
+              "type": "heading",
+              "text": "״ברגע שנחתתי בהודו, כל מה שהדחקתי מהמילואים התפוצץ לי בפנים. מזל שהייתם שם.״"
+            },
+            {
+              "id": "78091ff9-eb1c-45b7-96e2-acbda27493b2",
+              "type": "text",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם."
+            },
+            {
+              "id": "f639658d-d754-4c24-b0a7-36e779078218",
+              "type": "button",
+              "text": "לתרומה לעמותה",
+              "href": "#donate"
+            }
+          ],
+          "columns": 1,
+          "padding": 70,
+          "gap": 24,
+          "layout": "supportQuote"
+        },
+        {
+          "id": "59400a6d-7fe2-43fd-8c93-67d6df107fe4",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "902e7409-e851-4ca1-8eee-fc74485e8627",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "60a8561b-1e5a-4b89-b9c0-1faaa8c46416",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "ddca8562-16bf-4e43-bc67-92ce4076a654",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "7bf1d846-f89b-47ba-9ab9-8bd286676e6b",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "158f114c-e1ba-4677-a88e-9db08d205a68",
+      "name": "הרצאות ופעילויות",
+      "slug": "activities",
+      "image": "/media/makom-17.jpg",
+      "nav": true,
+      "menu": true,
+      "sections": [
+        {
+          "id": "2f2ba440-04a7-4553-9b94-b951106979e0",
+          "name": "הרצאות ופעילויות",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "0cf37a31-c0c2-4d26-a2db-d88bfdf5d06f",
+              "type": "heading",
+              "text": "הרצאות ופעילויות"
+            },
+            {
+              "id": "13671890-8ebc-427d-81ae-02edf125bdc9",
+              "type": "text",
+              "text": "לארגונים ולקהילות"
+            }
+          ],
+          "poster": "/media/makom-17.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "c6c425c4-e745-405c-b678-b133dcfa6713",
+          "name": "פעילויות לקבוצות",
+          "type": "panels",
+          "widgets": [
+            {
+              "id": "768c4a3e-ded3-4b82-aca8-77940dce77bf",
+              "type": "label",
+              "text": "נפגשים ולומדים"
+            },
+            {
+              "id": "f53b0d1f-26e8-4987-8b63-77e326a62614",
+              "type": "heading",
+              "text": "שיחה על מה שקורה כשחוזרים לשגרה או יוצאים לדרך."
+            },
+            {
+              "id": "87b002c6-007a-4dd6-9902-63c8a9c892f8",
+              "type": "card",
+              "title": "הרצאות לקהילות ולארגונים",
+              "text": "איך נראית התמודדות עם מצוקה נפשית רחוק מהבית? בהרצאה נכיר את העבודה במרכזים בהודו ונדבר על הדרכים להקשיב ולחבר אדם לעזרה מתאימה.",
+              "src": "/media/makom-18.jpg",
+              "alt": "הרצאות לקהילות ולארגונים",
+              "sub": "",
+              "href": "/contact#join",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "ליצירת קשר",
+              "points": ""
+            },
+            {
+              "id": "b13f2259-1314-43c0-9bf1-6d3c59ca5305",
+              "type": "card",
+              "title": "מעגלי שיח וסדנאות חוסן",
+              "text": "סדנאות חוסן, מפגשים קבוצתיים, עיבוד חוויות, יוגה רגישה לטראומה וכלים להתמודדות. הזדמנות לדבר, לשתף ולפגוש אנשים שלא צריך להסביר להם הכול.",
+              "src": "/media/makom-20.jpg",
+              "alt": "מעגלי שיח וסדנאות חוסן",
+              "sub": "",
+              "href": "/contact#join",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "ליצירת קשר",
+              "points": ""
+            },
+            {
+              "id": "70bdb44a-3ea7-4548-beae-665aae0c80fe",
+              "type": "card",
+              "title": "פעילויות גוף ונפש",
+              "text": "תרגול יוגה רגישה לטראומה ומפגשי גוף ונפש מציעים עוד דרך לעצור לרגע ולהתמודד עם מה שעולה בדרך.",
+              "src": "/media/makom-21.jpg",
+              "alt": "פעילויות גוף ונפש",
+              "sub": "",
+              "href": "/contact#join",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "ליצירת קשר",
+              "points": ""
+            }
+          ]
+        },
+        {
+          "id": "6b4610a6-2f71-457b-81c5-7868af4b7e3f",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "d13f31d3-4b9a-4040-a7a6-183b632bf81a",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "0dfce518-3897-4980-885a-a2ba8c4abeba",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "a5b95e53-1cf2-4496-a49d-bbd0c75f80d5",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "7b38d7df-ade8-4d32-a69b-f631779f17bc",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "c7f17baa-94d7-458c-80e7-c3a3d952a0ae",
+      "name": "יצירת קשר",
+      "slug": "contact",
+      "image": "/media/makom-8.jpg",
+      "nav": true,
+      "menu": true,
+      "sections": [
+        {
+          "id": "f747ccf5-b93c-4a08-b527-5e2ab1d2ba22",
+          "name": "יצירת קשר",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "a4b46924-5cef-4bc1-bca9-e222c0f50c9e",
+              "type": "heading",
+              "text": "יצירת קשר"
+            },
+            {
+              "id": "e7a16a02-1754-4210-b613-9b361d505bab",
+              "type": "text",
+              "text": "פעילות, התנדבות ושיתופי פעולה"
+            }
+          ],
+          "poster": "/media/makom-8.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "ee1d2c10-5a37-4b4c-aca1-379f77631d52",
+          "name": "פרטי קשר",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "588e938e-462a-4ed5-9c6b-7086eb68c523",
+              "type": "heading",
+              "text": "איך אפשר להגיע אלינו?"
+            },
+            {
+              "id": "e3e22259-f7d9-4dfd-a2a6-c4deb2f6b3e9",
+              "type": "text",
+              "text": "לפניות כלליות, לשאלות על המרכזים בהודו ולתיאום פעילות אפשר לכתוב לצוות העמותה. אין לשלוח מידע רפואי או פרטים רגישים."
+            },
+            {
+              "id": "8b9b4105-4ebb-4ba1-939b-fb7e334ce64a",
+              "type": "button",
+              "text": "india@hamakom.ngo",
+              "href": "mailto:india@hamakom.ngo"
+            },
+            {
+              "id": "c084709e-103d-47bf-a6a8-71b48c1c0d56",
+              "type": "button",
+              "text": "להצטרפות ולמידע על הפעילות",
+              "href": "#join"
+            }
+          ],
+          "columns": 1,
+          "padding": 70,
+          "gap": 24,
+          "layout": "supportQuote"
+        },
+        {
+          "id": "dd5dbec0-6d81-42ad-87a9-b633204b3307",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "58037863-1d74-480c-96d8-9aa24ebd99e6",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "34d95907-578c-44d1-a35e-760309278be4",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "7c740c4e-eaa4-4420-bfbf-ca007e44eb17",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "46a1c75d-51ef-45d7-b2d3-10e6efdc4637",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "7c062513-90ef-4f6d-b22d-349233cce639",
+      "name": "לזכר סרן (מיל׳) רון אפרימי ז״ל",
+      "slug": "ron",
+      "image": "/media/makom-16.jpg",
+      "nav": false,
+      "menu": true,
+      "sections": [
+        {
+          "id": "c5c985db-840a-4bff-a974-4632052dcabf",
+          "name": "לזכר סרן (מיל׳) רון אפרימי ז״ל",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "1c13b4d7-fb28-412b-b263-62351ec1714a",
+              "type": "heading",
+              "text": "לזכר סרן (מיל׳)\nרון אפרימי ז״ל"
+            },
+            {
+              "id": "0d9127a3-dbbd-4362-a5a2-46ba758a7c49",
+              "type": "text",
+              "text": "ממשיכים את דרכו"
+            }
+          ],
+          "poster": "/media/makom-16.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "17322c74-e28f-4f12-80aa-234d3519570a",
+          "name": "רון אפרימי",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "38c0f844-44fe-457b-bccd-f5bcd8421031",
+              "type": "image",
+              "src": "/media/makom-0.jpg",
+              "alt": "רון אפרימי"
+            },
+            {
+              "id": "6b490084-db66-4b99-a7ca-625671b4169a",
+              "type": "label",
+              "text": "רון אפרימי"
+            },
+            {
+              "id": "26cd6685-1bb7-49fc-ac65-4d38df5ddc37",
+              "type": "heading",
+              "text": "אדם, חבר ומפקד שאהב מוזיקה, טיולים ואנשים."
+            },
+            {
+              "id": "342385b8-4ebf-4cfd-989d-7a79bae515be",
+              "type": "text",
+              "text": "רון, בנם של ג׳ודי ושמוליק, אח של עומרי וגל ובן זוגה של גפן, היה בן 26 בנופלו במלחמת חרבות ברזל.\n\nלאורך הלחימה דאג רון לחייליו והיה כתובת למי שהתמודד עם לחץ וחרדה. ברוחו הוקמה עמותת המקום, שמציעה לישראלים רחוק מהבית מרחב בטוח ומישהו לדבר איתו."
+            }
+          ]
+        },
+        {
+          "id": "75991caa-b98c-41ac-8403-686771d7a99b",
+          "name": "מרחב לסיוע",
+          "type": "grid",
+          "widgets": [
+            {
+              "id": "8115db41-8f41-45b2-b594-61d6311f371e",
+              "type": "heading",
+              "text": "מרחב לסיוע\nגם בקצה העולם"
+            }
+          ],
+          "columns": 1,
+          "padding": 70,
+          "gap": 24,
+          "layout": "makomQuote",
+          "anchor": "makom",
+          "align": "center",
+          "bg": "#1c332b",
+          "color": "#ffffff"
+        },
+        {
+          "id": "10ea0d6f-cb7b-4d68-a0cb-cafc91febad6",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "8b440bfa-5d60-41d5-9264-f3d7a65b6f71",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "5f71e434-d55a-40fa-924d-35516e106541",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "1a19721f-659c-449a-b7e7-e486faa52160",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "f4c07b52-90e7-4251-950e-ea82886311c8",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "16d6b579-2608-4faa-b096-8a85f77e7c4a",
+      "name": "המקום להיות בו",
+      "slug": "what-we-do/space",
+      "image": "/media/makom-19.jpg",
+      "nav": false,
+      "menu": false,
+      "sections": [
+        {
+          "id": "93004f0d-8447-4182-9530-3cb45b10633c",
+          "name": "המקום להיות בו",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "b38c25f7-ebc1-41c7-866b-8abfe9300537",
+              "type": "heading",
+              "text": "המקום להיות בו"
+            },
+            {
+              "id": "2f618085-6ae6-4f2e-be3a-025ab88224db",
+              "type": "text",
+              "text": "מה אנחנו עושים"
+            }
+          ],
+          "poster": "/media/makom-19.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "48bdc058-ff36-42cf-af0e-bc3df43d5ead",
+          "name": "המענה שלנו",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "2bf42dde-f8f8-42fd-94fd-8e155b0482e9",
+              "type": "image",
+              "src": "/media/makom-23.jpg",
+              "alt": "המענה שלנו"
+            },
+            {
+              "id": "4d0348e2-358b-4d10-8f43-d1d87d14d773",
+              "type": "label",
+              "text": "המענה שלנו"
+            },
+            {
+              "id": "6c4224aa-5c2b-4158-be7a-f6aca26832c3",
+              "type": "heading",
+              "text": "הזדמנות להוריד מגננות"
+            },
+            {
+              "id": "0dc29e95-c0df-410c-b074-d0a2d4a0f932",
+              "type": "text",
+              "text": "מקום נגיש, בלי תיאום מראש, להכיר אנשים שעברו חוויות דומות, לשתות קפה, לדבר ולהרגיש שייכים. המקום מאפשר לעצור לרגע, להוריד מגננות ולדעת שיש סביבכם אנשים שמבינים."
+            }
+          ]
+        },
+        {
+          "id": "db802508-6e66-468f-b8da-726dbbeab2b9",
+          "name": "מענים נוספים",
+          "type": "carousel",
+          "widgets": [
+            {
+              "id": "7653d5ab-b2d2-49f1-8002-331d17cccbf5",
+              "type": "label",
+              "text": "מה עוד אפשר למצוא במרחב"
+            },
+            {
+              "id": "5ee15b84-9506-441b-9555-b50c77e6222e",
+              "type": "card",
+              "title": "המקום להיפגש ולעבד",
+              "text": "סדנאות חוסן, מפגשים קבוצתיים, עיבוד חוויות, יוגה רגישה לטראומה וכלים להתמודדות. הזדמנות לדבר, לשתף ולפגוש אנשים שלא צריך להסביר להם הכול.",
+              "src": "/media/makom-4.jpg",
+              "alt": "המקום להיפגש ולעבד",
+              "sub": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים.",
+              "href": "/what-we-do/groups",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "56f4b683-00d6-4f95-8d03-cfb2693a2e77",
+              "type": "card",
+              "title": "המקום לדבר",
+              "text": "שיחות אישיות אחד על אחד עם עובדות ועובדים סוציאליים העוסקים בטראומה. מרחב אישי לשתף במה שעובר עליכם, לקבל תמיכה, הכוונה וסיוע בהתמודדות עם הקשיים שעולים בדרך.",
+              "src": "/media/makom-9.jpg",
+              "alt": "המקום לדבר",
+              "sub": "לפעמים צריך פשוט מישהו שיקשיב.",
+              "href": "/what-we-do/talk",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "008c47f7-6ec2-4b3d-9320-8480f87d3dee",
+              "type": "card",
+              "title": "המקום להמשיך מכאן",
+              "text": "כשנדרש מענה נוסף, אנחנו מסייעים בחיבור לגורמי טיפול מתאימים, לאפשרויות טיפול מרחוק ולהמשך טיפול בישראל, באמצעות רשת השותפים המקצועיים שלנו.",
+              "src": "/media/makom-14.jpg",
+              "alt": "המקום להמשיך מכאן",
+              "sub": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז.",
+              "href": "/what-we-do/continuity",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            }
+          ],
+          "columns": 3,
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "25fe36d4-25dd-474f-9c9a-ad97208482cd",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "f4140dcf-5d3f-490a-a158-2a401931b0cd",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "359b2f72-deb4-4ee3-8d76-a1112d8f6014",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "ccccef2f-a610-420f-b620-99a938255c86",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "e57b8e67-0108-426a-8de1-9d29aa2898ea",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "a95539f8-f659-4896-b608-1a599bf1b679",
+      "name": "המקום להיפגש ולעבד",
+      "slug": "what-we-do/groups",
+      "image": "/media/makom-4.jpg",
+      "nav": false,
+      "menu": false,
+      "sections": [
+        {
+          "id": "a1fe09ed-124a-489c-9179-6e663bbb0eb4",
+          "name": "המקום להיפגש ולעבד",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "0077f40d-a9b9-4bde-8767-6a83769ed532",
+              "type": "heading",
+              "text": "המקום להיפגש ולעבד"
+            },
+            {
+              "id": "6e1d35b1-de87-4531-b0cb-aacc02903c3f",
+              "type": "text",
+              "text": "מה אנחנו עושים"
+            }
+          ],
+          "poster": "/media/makom-4.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "29805b40-6c06-415e-888c-2849542ab658",
+          "name": "המענה שלנו",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "8aa7d9a4-b99f-4c46-902c-e6b577edf54e",
+              "type": "image",
+              "src": "/media/makom-5.jpg",
+              "alt": "המענה שלנו"
+            },
+            {
+              "id": "131b92cb-be93-48dd-b524-d276a431c99f",
+              "type": "label",
+              "text": "המענה שלנו"
+            },
+            {
+              "id": "cb1fdc88-66bc-45a6-b5f7-8ec7b078130f",
+              "type": "heading",
+              "text": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים."
+            },
+            {
+              "id": "33f3197d-775e-4b93-85b9-c2b885bff511",
+              "type": "text",
+              "text": "סדנאות חוסן, מפגשים קבוצתיים, עיבוד חוויות, יוגה רגישה לטראומה וכלים להתמודדות. הזדמנות לדבר, לשתף ולפגוש אנשים שלא צריך להסביר להם הכול."
+            }
+          ]
+        },
+        {
+          "id": "1de02517-8438-47a9-b7a4-70d4c198d3f8",
+          "name": "מענים נוספים",
+          "type": "carousel",
+          "widgets": [
+            {
+              "id": "56d181d9-42bd-42e5-b830-a392f46c0da6",
+              "type": "label",
+              "text": "מה עוד אפשר למצוא במרחב"
+            },
+            {
+              "id": "a3157349-4818-4788-9462-10c4c588e77d",
+              "type": "card",
+              "title": "המקום להיות בו",
+              "text": "מקום נגיש, בלי תיאום מראש, להכיר אנשים שעברו חוויות דומות, לשתות קפה, לדבר ולהרגיש שייכים. המקום מאפשר לעצור לרגע, להוריד מגננות ולדעת שיש סביבכם אנשים שמבינים.",
+              "src": "/media/makom-19.jpg",
+              "alt": "המקום להיות בו",
+              "sub": "הזדמנות להוריד מגננות",
+              "href": "/what-we-do/space",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "76486dc5-012e-40d6-8eb9-0bd771fc1eb8",
+              "type": "card",
+              "title": "המקום לדבר",
+              "text": "שיחות אישיות אחד על אחד עם עובדות ועובדים סוציאליים העוסקים בטראומה. מרחב אישי לשתף במה שעובר עליכם, לקבל תמיכה, הכוונה וסיוע בהתמודדות עם הקשיים שעולים בדרך.",
+              "src": "/media/makom-9.jpg",
+              "alt": "המקום לדבר",
+              "sub": "לפעמים צריך פשוט מישהו שיקשיב.",
+              "href": "/what-we-do/talk",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "500dd822-a06f-472a-a4dc-c17d090abf26",
+              "type": "card",
+              "title": "המקום להמשיך מכאן",
+              "text": "כשנדרש מענה נוסף, אנחנו מסייעים בחיבור לגורמי טיפול מתאימים, לאפשרויות טיפול מרחוק ולהמשך טיפול בישראל, באמצעות רשת השותפים המקצועיים שלנו.",
+              "src": "/media/makom-14.jpg",
+              "alt": "המקום להמשיך מכאן",
+              "sub": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז.",
+              "href": "/what-we-do/continuity",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            }
+          ],
+          "columns": 3,
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "9a7ce160-0f90-4665-ac94-1c50a984e8a0",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "0c8c5a0d-832d-4a84-9af6-ccc79b5763a2",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "bf72fd8a-65d8-4e1a-839e-a5a78e86c2c9",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "3d708757-9b01-450b-8f9b-fb75ce565710",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "e5b5613e-a116-4df0-afe4-be31abf008bd",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "cfab80dd-5949-41e8-96e8-684c6738d0ed",
+      "name": "המקום לדבר",
+      "slug": "what-we-do/talk",
+      "image": "/media/makom-9.jpg",
+      "nav": false,
+      "menu": false,
+      "sections": [
+        {
+          "id": "cbcd725b-75c6-4571-89a7-5eb3e788dd88",
+          "name": "המקום לדבר",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "7c228f7e-d3a0-4e8b-b497-6216460576cb",
+              "type": "heading",
+              "text": "המקום לדבר"
+            },
+            {
+              "id": "e3d26776-fdac-4068-905a-5d8a0908f1dc",
+              "type": "text",
+              "text": "מה אנחנו עושים"
+            }
+          ],
+          "poster": "/media/makom-9.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "89b14bd0-6a73-40c9-aa6e-fd2e4d2443a6",
+          "name": "המענה שלנו",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "fdfb3579-dcac-4af8-889c-28afc19c43ba",
+              "type": "image",
+              "src": "/media/makom-8.jpg",
+              "alt": "המענה שלנו"
+            },
+            {
+              "id": "d0dee036-6237-42ee-95ff-9b11f8b79c32",
+              "type": "label",
+              "text": "המענה שלנו"
+            },
+            {
+              "id": "4be51510-90aa-4dd0-b22d-b92b9a869d70",
+              "type": "heading",
+              "text": "לפעמים צריך פשוט מישהו שיקשיב."
+            },
+            {
+              "id": "a1394080-c0bf-4839-96d4-7fe599a9b878",
+              "type": "text",
+              "text": "שיחות אישיות אחד על אחד עם עובדות ועובדים סוציאליים העוסקים בטראומה. מרחב אישי לשתף במה שעובר עליכם, לקבל תמיכה, הכוונה וסיוע בהתמודדות עם הקשיים שעולים בדרך."
+            }
+          ]
+        },
+        {
+          "id": "231ff753-390e-43bb-8541-4aaba655397d",
+          "name": "מענים נוספים",
+          "type": "carousel",
+          "widgets": [
+            {
+              "id": "1d107df4-f9b1-4ba4-8b70-1bc0f3433cda",
+              "type": "label",
+              "text": "מה עוד אפשר למצוא במרחב"
+            },
+            {
+              "id": "5bf27bd6-b4b1-49cd-a7b1-9623890d69fa",
+              "type": "card",
+              "title": "המקום להיות בו",
+              "text": "מקום נגיש, בלי תיאום מראש, להכיר אנשים שעברו חוויות דומות, לשתות קפה, לדבר ולהרגיש שייכים. המקום מאפשר לעצור לרגע, להוריד מגננות ולדעת שיש סביבכם אנשים שמבינים.",
+              "src": "/media/makom-19.jpg",
+              "alt": "המקום להיות בו",
+              "sub": "הזדמנות להוריד מגננות",
+              "href": "/what-we-do/space",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "f5525661-41fc-4354-ba66-4a35284d936f",
+              "type": "card",
+              "title": "המקום להיפגש ולעבד",
+              "text": "סדנאות חוסן, מפגשים קבוצתיים, עיבוד חוויות, יוגה רגישה לטראומה וכלים להתמודדות. הזדמנות לדבר, לשתף ולפגוש אנשים שלא צריך להסביר להם הכול.",
+              "src": "/media/makom-4.jpg",
+              "alt": "המקום להיפגש ולעבד",
+              "sub": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים.",
+              "href": "/what-we-do/groups",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "908f1fab-8665-4f94-a5b9-1f3c4b61bcd1",
+              "type": "card",
+              "title": "המקום להמשיך מכאן",
+              "text": "כשנדרש מענה נוסף, אנחנו מסייעים בחיבור לגורמי טיפול מתאימים, לאפשרויות טיפול מרחוק ולהמשך טיפול בישראל, באמצעות רשת השותפים המקצועיים שלנו.",
+              "src": "/media/makom-14.jpg",
+              "alt": "המקום להמשיך מכאן",
+              "sub": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז.",
+              "href": "/what-we-do/continuity",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            }
+          ],
+          "columns": 3,
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "4003d0ed-52e4-4e4f-89ed-3607f1dbe9b6",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "cb1bc5e7-0c08-4ff8-bf64-1fe3622db2b9",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "4318ea09-4cd1-4d4e-a466-afb9d9369a73",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "710dab22-fd8e-4142-91e9-5005514f38a5",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "591aee88-6de9-47e2-9455-57c172d3be9f",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "29ea4510-875f-46c5-902e-38afe0a96c8d",
+      "name": "המקום להמשיך מכאן",
+      "slug": "what-we-do/continuity",
+      "image": "/media/makom-14.jpg",
+      "nav": false,
+      "menu": false,
+      "sections": [
+        {
+          "id": "38a09bdd-0295-4cf3-9d46-6da1bec8d545",
+          "name": "המקום להמשיך מכאן",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "cdb1c23b-a57c-4a85-9ebe-7f11401cbefb",
+              "type": "heading",
+              "text": "המקום להמשיך מכאן"
+            },
+            {
+              "id": "b12dd88b-18b6-4441-8e9f-468aba789dea",
+              "type": "text",
+              "text": "מה אנחנו עושים"
+            }
+          ],
+          "poster": "/media/makom-14.jpg",
+          "video": "",
+          "shade": 22,
+          "scroll": "גלו עוד בגלילה",
+          "layout": "cover"
+        },
+        {
+          "id": "8ea00f13-d3d4-4917-b271-b8fe143ef668",
+          "name": "המענה שלנו",
+          "type": "intro",
+          "widgets": [
+            {
+              "id": "f8b8febf-c8a5-4d3d-b247-55c4b4bc1d54",
+              "type": "image",
+              "src": "/media/makom-9.jpg",
+              "alt": "המענה שלנו"
+            },
+            {
+              "id": "069217e3-bcb8-4a5e-a284-526ff29a5743",
+              "type": "label",
+              "text": "המענה שלנו"
+            },
+            {
+              "id": "741a412b-c02d-48d6-b768-9080b676f949",
+              "type": "heading",
+              "text": "כי התמיכה לא חייבת להסתיים כשעוזבים את המרכז."
+            },
+            {
+              "id": "e4d36801-c4a5-4682-ae0e-8022e879be2b",
+              "type": "text",
+              "text": "כשנדרש מענה נוסף, אנחנו מסייעים בחיבור לגורמי טיפול מתאימים, לאפשרויות טיפול מרחוק ולהמשך טיפול בישראל, באמצעות רשת השותפים המקצועיים שלנו."
+            }
+          ]
+        },
+        {
+          "id": "59eba970-8bd7-461f-b44d-c2d1ffa79636",
+          "name": "מענים נוספים",
+          "type": "carousel",
+          "widgets": [
+            {
+              "id": "edc499c5-bbaf-4aa9-9e12-715f4ad358bc",
+              "type": "label",
+              "text": "מה עוד אפשר למצוא במרחב"
+            },
+            {
+              "id": "40ae6d92-8225-47f2-ab8e-f815718f5d0f",
+              "type": "card",
+              "title": "המקום להיות בו",
+              "text": "מקום נגיש, בלי תיאום מראש, להכיר אנשים שעברו חוויות דומות, לשתות קפה, לדבר ולהרגיש שייכים. המקום מאפשר לעצור לרגע, להוריד מגננות ולדעת שיש סביבכם אנשים שמבינים.",
+              "src": "/media/makom-19.jpg",
+              "alt": "המקום להיות בו",
+              "sub": "הזדמנות להוריד מגננות",
+              "href": "/what-we-do/space",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "ab7f2731-6d6f-463a-8362-e83dbeb7ecb6",
+              "type": "card",
+              "title": "המקום להיפגש ולעבד",
+              "text": "סדנאות חוסן, מפגשים קבוצתיים, עיבוד חוויות, יוגה רגישה לטראומה וכלים להתמודדות. הזדמנות לדבר, לשתף ולפגוש אנשים שלא צריך להסביר להם הכול.",
+              "src": "/media/makom-4.jpg",
+              "alt": "המקום להיפגש ולעבד",
+              "sub": "לתת מקום למה שעברתם, יחד עם אנשים שמבינים.",
+              "href": "/what-we-do/groups",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            },
+            {
+              "id": "7502e8bc-1656-44db-899f-f6e33288ffc2",
+              "type": "card",
+              "title": "המקום לדבר",
+              "text": "שיחות אישיות אחד על אחד עם עובדות ועובדים סוציאליים העוסקים בטראומה. מרחב אישי לשתף במה שעובר עליכם, לקבל תמיכה, הכוונה וסיוע בהתמודדות עם הקשיים שעולים בדרך.",
+              "src": "/media/makom-9.jpg",
+              "alt": "המקום לדבר",
+              "sub": "לפעמים צריך פשוט מישהו שיקשיב.",
+              "href": "/what-we-do/talk",
+              "mobileSrc": "",
+              "detail": "",
+              "cta": "למידע נוסף",
+              "points": ""
+            }
+          ],
+          "columns": 3,
+          "bg": "#1c332b",
+          "color": "#f8f5ee"
+        },
+        {
+          "id": "5f576ed0-7fe2-412e-9494-363a0bad9868",
+          "name": "אזור תרומות",
+          "type": "fundraiser",
+          "widgets": [
+            {
+              "id": "bf847686-9b7d-4612-99b0-dab13e444a97",
+              "type": "donation",
+              "title": "לתרומה לעמותה",
+              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+              "src": "/media/makom-11.jpg",
+              "mobileSrc": "",
+              "alt": "מפגש במרחב של המקום",
+              "kicker": "תומכים במקום",
+              "emphasize": true,
+              "onceTitle": "תרומה חד-פעמית",
+              "monthlyTitle": "תרומה חודשית",
+              "monthlySuffix": "בכל חודש",
+              "monthlyFirst": false,
+              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+              "amounts": "280,560,840",
+              "monthlyAmounts": "70,140,280",
+              "currency": "₪",
+              "other": "אחר",
+              "customLabel": "סכום התרומה",
+              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
+              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
+              "genericImpact": "תודה על כל תרומה",
+              "next": "הבא",
+              "secure": "הדגמה בלבד · ללא חיוב",
+              "pay": "מעבר לתשלום",
+              "back": "שינוי התרומה",
+              "summary": "עדיין לא בוצע חיוב. פרטי התרומה יאושרו בעמוד התשלום.",
+              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+              "onceUrl": "",
+              "monthlyUrl": "",
+              "paypal": "",
+              "credit": "",
+              "bit": "",
+              "actionColor": "",
+              "tint": "",
+              "surface": ""
+            }
+          ],
+          "anchor": "donate",
+          "sync": "giving"
+        },
+        {
+          "id": "3aa18645-ecd8-4dc1-82c8-d71e0281068a",
+          "name": "הצטרפו אלינו",
+          "type": "signup",
+          "widgets": [
+            {
+              "id": "86490e78-a91f-464b-bcef-7c9942b163bf",
+              "type": "image",
+              "src": "/media/makom-4.jpg",
+              "alt": "פעילות קבוצתית במרחב"
+            },
+            {
+              "id": "2cae1935-4f6b-4468-b9f3-7429b236a799",
+              "type": "form",
+              "description": "רוצים לשמוע על הפעילויות, להזמין הרצאה או להתנדב? כאן אפשר לבחור מה מעניין אתכם.",
+              "nameLabel": "שם מלא",
+              "emailLabel": "כתובת אימייל",
+              "phoneLabel": "טלפון",
+              "countryLabel": "מדינה",
+              "countryPlaceholder": "בחירת מדינה",
+              "countryVisible": true,
+              "dialVisible": true,
+              "dialLabel": "קידומת בינלאומית",
+              "defaultRegion": "IL",
+              "messageLabel": "הודעה",
+              "topicLabel": "אשמח לקבל מידע על",
+              "agree": "קראתי ואני מסכים/ה לתנאים ולשמירת הפרטים לפי",
+              "privacy": "מדיניות הפרטיות",
+              "policyLink": "/privacy-terms",
+              "success": "תודה, הפרטים התקבלו בהצלחה.",
+              "pending": "שולחים…",
+              "failure": "השליחה נכשלה. נסו שוב בעוד רגע.",
+              "phoneVisible": true,
+              "messageVisible": true,
+              "phoneRequired": false,
+              "text": "הצטרפו אלינו",
+              "topics": "פעילות במרחבים,הרצאות וסדנאות,התנדבות,תמיכה בעמותה",
+              "button": "שליחת פרטים"
+            }
+          ],
+          "bg": "#d6c9ac",
+          "color": "#1c332b",
+          "anchor": "join",
+          "sync": "join"
+        }
+      ]
+    },
+    {
+      "id": "52d89941-0372-4a4b-a76d-88e648f94599",
+      "name": "פרטיות ותנאים",
+      "slug": "privacy-terms",
+      "image": "/media/makom-19.jpg",
+      "nav": false,
+      "menu": false,
+      "sections": [
+        {
+          "id": "617595b3-b07d-456b-816a-5788a3c99470",
+          "name": "גוף כתבה",
+          "type": "article",
+          "widgets": [
+            {
+              "id": "acf8d621-a395-497c-bbed-55b57bb4ccb3",
+              "type": "label",
+              "text": "המקום"
+            },
+            {
+              "id": "453b8a87-d825-459e-8bbd-79476dbb9362",
+              "type": "heading",
+              "text": "פרטיות בתצוגה המקדימה"
+            },
+            {
+              "id": "01685732-1f2b-47bb-a95f-2a884d270d59",
+              "type": "text",
+              "text": "זוהי תצוגה מקדימה של אתר העמותה. טופס ההצטרפות אינו שולח את הפרטים שהוזנו, ובחירת סכום לתרומה אינה מבצעת תשלום. אין להזין בטפסים מידע אישי רגיש או רפואי. קישורים לאתרים חיצוניים כפופים לתנאי אותם אתרים."
+            },
+            {
+              "id": "5ae0e273-3389-4ead-b2b3-a6d82e675843",
+              "type": "button",
+              "text": "חזרה לעמוד הראשי",
+              "href": "/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
