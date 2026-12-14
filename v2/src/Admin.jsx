@@ -1500,9 +1500,31 @@ function Editor() {
             {"src" in w &&
               f(
                 "src",
-                w.type === "video" ? "וידאו" : "תמונה",
+                w.type === "video" ? "וידאו" : w.type === "slide" ? "תמונת הכרטיס" : "תמונה",
                 w.type === "video" ? "video" : "image",
               )}
+            {w.type === "slide" && (
+              <div className="slideBgPick">
+                {f("bgSrc", "תמונת הרקע מאחורי הכרטיס", "image")}
+                <p>
+                  {w.bgSrc
+                    ? "לרקע יש תמונה נפרדת משל הכרטיס."
+                    : "כרגע הרקע מציג את אותה תמונה כמו בכרטיס. אפשר לבחור לו תמונה נפרדת."}
+                </p>
+                {w.bgSrc ? (
+                  <button className="secondary" onClick={() => change(w, "bgSrc", undefined)}>
+                    שימוש באותה תמונה של הכרטיס
+                  </button>
+                ) : (
+                  <button
+                    className="secondary"
+                    onClick={() => pick({ change: (v) => change(w, "bgSrc", v), kind: "image" })}
+                  >
+                    בחירת תמונת רקע נפרדת
+                  </button>
+                )}
+              </div>
+            )}
             {"alt" in w && f("alt", "טקסט חלופי")}
             {("href" in w || w.type === "image") &&
               f("href", "קישור לעמוד, כתובת או #עוגן")}

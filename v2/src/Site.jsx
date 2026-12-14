@@ -538,7 +538,7 @@ function Slides({ s, items }) {
           <img
             className={"slideBg " + (k === i ? "active" : "")}
             key={w.id}
-            src={w.src || null}
+            src={w.bgSrc || w.src || null}
             loading="lazy"
             alt=""
           />
@@ -954,11 +954,32 @@ export default function Site({
     const target =
       initial &&
       document.getElementById(initial === "joinus" ? "join" : initial);
+    // Back, forward and reload return to the place the visitor left. The
+    // content arrives after the browser's own attempt, so the page does it.
+    const live = !editing && !inside;
+    if (live) history.scrollRestoration = "manual";
+    const kind = performance.getEntriesByType("navigation")[0]?.type;
+    const stored =
+      live && !target && (kind === "back_forward" || kind === "reload")
+        ? Number(sessionStorage.getItem("scroll:" + location.pathname)) || 0
+        : 0;
+    const save = () => {
+      if (live)
+        sessionStorage.setItem(
+          "scroll:" + location.pathname,
+          String(Math.round(scrollY)),
+        );
+    };
+    addEventListener("pagehide", save);
     const adjust = () => {
-      if (!target) return;
+      if (!target && !stored) return;
       if (smooth.current)
-        smooth.current.scrollTo(target, { force: true, immediate: true });
-      else target.scrollIntoView();
+        smooth.current.scrollTo(target || stored, {
+          force: true,
+          immediate: true,
+        });
+      else if (target) target.scrollIntoView();
+      else scrollTo(0, stored);
     };
     const anchorObserver = new ResizeObserver(adjust);
     const interactions = ["pointerdown", "wheel", "touchstart", "keydown"];
@@ -966,7 +987,7 @@ export default function Site({
       anchorObserver.disconnect();
       for (const event of interactions) removeEventListener(event, stopAdjust);
     }
-    if (target) {
+    if (target || stored) {
       for (const event of interactions)
         addEventListener(event, stopAdjust, { passive: true });
       anchorObserver.observe(wrap.current);
@@ -996,6 +1017,7 @@ export default function Site({
       stopAdjust();
       clearTimeout(anchorTimer);
       removeEventListener("pageshow", reset);
+      removeEventListener("pagehide", save);
       smooth.current?.destroy();
       smooth.current = null;
       removeEventListener("scroll", scroll);
@@ -1079,6 +1101,7 @@ export default function Site({
       setMenu(false);
       return;
     }
+    sessionStorage.setItem("scroll:" + location.pathname, String(Math.round(scrollY)));
     wrap.current.classList.add("leaving");
     setTimeout(() => location.assign(a.href), reduce ? 0 : site.transitionMs);
   }

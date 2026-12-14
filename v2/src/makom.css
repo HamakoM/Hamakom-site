@@ -848,3 +848,139 @@
     opacity: 1;
   }
 }
+
+/* Two sections of the same colour family in a row (paper after paper, green
+   after green) used to meet in a hard line, because each one draws its own
+   gradient. Now the upper background runs on under the top of the lower
+   section, and the lower background fades in over it, so the join is a soft
+   cross-fade. Colours and gradients stay as they are. */
+.makom.landscapeTheme {
+  --blend: clamp(90px, 14vw, 220px);
+}
+.makom.landscapeTheme .supportQuote {
+  background: none;
+  position: relative;
+  isolation: isolate;
+}
+.makom.landscapeTheme .supportQuote::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--sheet);
+}
+/* The green sections draw their colour in the same layer as their landscape,
+   so the layer can run on under the next section. Same look as before:
+   the landscape at 34% (92% for the large quote) over the dark green. */
+.makom.landscapeTheme .part:is(.nature, .links, .makomQuote)::before {
+  opacity: 1;
+  background:
+    linear-gradient(color-mix(in srgb, var(--night) 66%, transparent), color-mix(in srgb, var(--night) 66%, transparent)),
+    var(--woods),
+    var(--night);
+}
+.makom.landscapeTheme .part.makomQuote::before {
+  background:
+    linear-gradient(color-mix(in srgb, var(--night) 8%, transparent), color-mix(in srgb, var(--night) 8%, transparent)),
+    var(--woods),
+    var(--night);
+}
+.makom.landscapeTheme :is(.nature, .links, .makomQuote) + :is(.nature, .links, .makomQuote) {
+  background-color: transparent !important;
+}
+.makom.landscapeTheme
+  :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard, .numbers, .chapters)
+  + :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard)::before,
+.makom.landscapeTheme :is(.nature, .links, .makomQuote) + :is(.nature, .links, .makomQuote)::before {
+  -webkit-mask: linear-gradient(transparent, #000 var(--blend));
+  mask: linear-gradient(transparent, #000 var(--blend));
+}
+.makom.landscapeTheme
+  :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard):has(
+    + :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard)
+  )::before,
+.makom.landscapeTheme :is(.nature, .links, .makomQuote):has(+ :is(.nature, .links, .makomQuote))::before {
+  bottom: calc(-1 * var(--blend));
+}
+/* The paper grain is stronger on some sections than on others, so it is
+   cross-faded the same way. */
+.makom.landscapeTheme
+  :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard, .numbers, .chapters)
+  + :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard)::after,
+.makom.landscapeTheme :is(.nature, .links, .makomQuote) + :is(.nature, .links, .makomQuote)::after {
+  -webkit-mask: linear-gradient(transparent, #000 var(--blend));
+  mask: linear-gradient(transparent, #000 var(--blend));
+}
+.makom.landscapeTheme
+  :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard):has(
+    + :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard)
+  )::after,
+.makom.landscapeTheme :is(.nature, .links, .makomQuote):has(+ :is(.nature, .links, .makomQuote))::after {
+  bottom: calc(-1 * var(--blend));
+  -webkit-mask: linear-gradient(to top, transparent, #000 var(--blend));
+  mask: linear-gradient(to top, transparent, #000 var(--blend));
+}
+/* A section with a matching neighbour on both sides fades its grain at both
+   ends. */
+.makom.landscapeTheme
+  :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard, .numbers, .chapters)
+  + :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard):has(
+    + :is(.intro, .statement, .mission, .ecosystem, .article, .panels, .posts, .points, .supportQuote, .giftCard)
+  )::after,
+.makom.landscapeTheme :is(.nature, .links, .makomQuote) + :is(.nature, .links, .makomQuote):has(+ :is(.nature, .links, .makomQuote))::after {
+  -webkit-mask: linear-gradient(transparent, #000 var(--blend), #000 calc(100% - var(--blend)), transparent);
+  mask: linear-gradient(transparent, #000 var(--blend), #000 calc(100% - var(--blend)), transparent);
+}
+
+/* The nature section was designed to sit above the page links, which bring
+   their own top space. When something else follows it, its last lines were
+   touching the next section. */
+.makom .nature:not(:has(+ .links)) .content {
+  padding-block-end: max(8vw, 48px);
+}
+
+/* The donation section after a green section: its green panel fades in
+   instead of starting in a hard line. After a flat green section (the
+   carousel) the plain dark green it starts from is the same colour. After a
+   green landscape section the landscape above runs on under the top of the
+   panel, as between two green sections. */
+/* Only where the panel sits beside the photo; on narrow screens the photo comes first. */
+@media (min-width: 801px) {
+  .makom.landscapeTheme :is(.carousel, .nature, .links, .makomQuote) + .fundraiser .giving form::before,
+  .makom.landscapeTheme :is(.carousel, .nature, .links, .makomQuote) + .fundraiser .giving form::after {
+    -webkit-mask: linear-gradient(transparent, #000 var(--blend));
+    mask: linear-gradient(transparent, #000 var(--blend));
+  }
+  .makom.landscapeTheme :is(.nature, .links, .makomQuote) + .fundraiser {
+    background-color: transparent !important;
+  }
+  .makom.landscapeTheme :is(.nature, .links, .makomQuote) + .fundraiser .giving form::before {
+    opacity: 1;
+    background:
+      linear-gradient(color-mix(in srgb, var(--night) 66%, transparent), color-mix(in srgb, var(--night) 66%, transparent)),
+      var(--woods),
+      var(--night);
+  }
+  .makom.landscapeTheme :is(.nature, .links, .makomQuote):has(+ .fundraiser)::before {
+    bottom: calc(-1 * var(--blend));
+  }
+}
+
+/* Even space above and below. The numbers: from the top rule line to the edge
+   equals the space under the last line. The footer: as much room under the
+   last row as above the logo. */
+.makom .numbers .content {
+  padding-block-end: calc(8vw - 5px);
+}
+.makom footer {
+  padding-bottom: 8vw;
+}
+@media (max-width: 767px) {
+  .makom .numbers .content {
+    padding-block-end: calc(16vw - 4px);
+  }
+  .makom footer {
+    padding-bottom: 16vw;
+  }
+}

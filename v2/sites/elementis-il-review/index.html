@@ -14,7 +14,8 @@
     />
   </head>
   <body style="margin: 0; background: #f8f5ee">
-    <div id="root"></div>
+    <!-- The opening sheet, painted before the script runs, so a page change never shows a blank screen. -->
+    <div id="root"><div aria-hidden="true" style="position: fixed; inset: 0; z-index: 100; isolation: isolate; background: radial-gradient(ellipse 40% 85% at 54% 0%, #ffffffec, transparent), radial-gradient(ellipse 24% 94% at 19% 65%, color-mix(in srgb, #b39b86 24%, transparent), transparent), linear-gradient(104deg, #f4ede0, #eadcca 36%, #f4ecde 65%, #e9dac7 79%, #faf5eb)"><div style="position: absolute; inset: 0; background: url(/media/paper-grain.png); opacity: 0.156; mix-blend-mode: overlay"></div></div></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

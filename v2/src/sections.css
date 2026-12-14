@@ -36,6 +36,27 @@
   filter: brightness(0.2);
   animation: logoIn 0.9s var(--ease) both;
 }
+/* Leaving a page: the opening sheet rises over it, so the next page starts
+   from exactly the picture this one ends on. */
+.website.leaving:has(.opening)::after {
+  transform: scaleY(0);
+}
+.website.leaving .opening {
+  z-index: 300;
+  animation: cover var(--change) cubic-bezier(0.68, 0, 0.33, 1) both;
+}
+.website.leaving .opening img {
+  animation: none;
+  opacity: 0;
+}
+@keyframes cover {
+  0% {
+    clip-path: inset(100% 0 0 0);
+  }
+  100% {
+    clip-path: inset(0);
+  }
+}
 @keyframes lift {
   0%,
   36% {
