@@ -35,6 +35,36 @@ export const donationDefaults = {
   tint: "",
   surface: "",
 };
+// The donation card (second donation layout, 15.12.2026). Copy is reused from
+// the donation calculator above; nothing new was written for it.
+export const giftCardDefaults = {
+  title: "תומכים במקום",
+  text: "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
+  src: "/media/makom-3.jpg",
+  alt: "מפגש קבוצתי בין ההרים",
+  onceTitle: "תרומה חד-פעמית",
+  monthlyTitle: "תרומה חודשית",
+  monthlyFirst: false,
+  onceCaption: "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
+  monthlyCaption: "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
+  amounts: "280,560,840",
+  monthlyAmounts: "70,140,280",
+  currency: "₪",
+  other: "אחר",
+  customLabel: "סכום התרומה",
+  impact: "תודה שבחרתם לתמוך בפעילות שלנו.",
+  monthlyImpact: "תודה שבחרתם לתמוך בנו מדי חודש.",
+  genericImpact: "תודה על כל תרומה",
+  next: "הבא",
+  secure: "הדגמה בלבד · ללא חיוב",
+  back: "שינוי התרומה",
+  unconfigured: "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
+  artShape: "arch",
+  artSide: "end",
+  artMobile: "top",
+  badges: [],
+};
+
 export const donationFields = {
   kicker: ["תווית מעל הכותרת"],
   emphasize: ["הדגשת המילה האחרונה בכותרת", "check"],

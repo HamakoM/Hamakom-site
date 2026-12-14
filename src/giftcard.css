@@ -1,0 +1,318 @@
+/* Donation card section, drawn in the language of the Hamakom site: the warm
+   paper sheet with grain, the arch photo of the intro, the label with the
+   copper mark, thin rules with radio marks like the donation calculator, and
+   the dark pill button of the header. Every colour can be changed in the
+   editor; an optional band colour splits the background in two. */
+.part.giftCard {
+  position: relative;
+  isolation: isolate;
+  color: var(--night);
+  background-image: linear-gradient(
+    to bottom,
+    transparent var(--bandAt, 100%),
+    var(--band, transparent) var(--bandAt, 100%)
+  );
+}
+.makom .part.giftCard::before,
+.makom .part.giftCard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.makom .part.giftCard::before {
+  background: var(--sheet);
+  opacity: 0.85;
+}
+.makom .part.giftCard::after {
+  background: var(--texture);
+  mix-blend-mode: multiply;
+  opacity: calc(0.39 * var(--grain, 1));
+}
+.part.giftCard .content {
+  padding-inline: var(--edge);
+}
+.widget.donationCard {
+  container-type: inline-size;
+  white-space: normal;
+  min-width: 0;
+  width: 100%;
+}
+.gcWrap {
+  --rule: color-mix(in srgb, currentColor 30%, transparent);
+  --hi: var(--tint, var(--inkAccent));
+  --act: var(--action, var(--night));
+  max-width: var(--cardMax, 1240px);
+  margin-inline: auto;
+  font-size: var(--size, clamp(16px, 1.3cqw, 21px));
+  line-height: 1.45;
+}
+.giftCardBox {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  align-items: center;
+  gap: clamp(28px, 6cqw, 110px);
+  background: var(--cardBg, transparent);
+  color: var(--cardColor, inherit);
+  border: 1px solid var(--cardBorder, transparent);
+  border-radius: var(--round, 12px);
+}
+.giftCardBox.side-start .giftCardArt {
+  order: -1;
+}
+.giftCardForm {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: var(--cardPad, 0);
+  gap: 1.35em;
+  min-width: 0;
+}
+.gcIntro .label {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  font-size: 0.86em;
+  margin-bottom: 1.6em;
+}
+.gcIntro h2 {
+  font-family: var(--title);
+  font-weight: 235;
+  font-size: var(--titleSize, clamp(32px, 3.6cqw, 72px));
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.gcIntro p {
+  margin-top: 0.95em;
+  max-width: 30em;
+  text-wrap: pretty;
+}
+/* Once or monthly: rules with a radio mark, as in the donation calculator. */
+.gcFreq {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 0.4em;
+}
+.gcFreq button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.65em;
+  min-height: 48px;
+  padding: 1em 0;
+  border-block: 1px solid var(--rule);
+  color: inherit;
+  font: inherit;
+  transition: color 0.35s;
+}
+.gcFreq button::before {
+  content: "";
+  flex: none;
+  width: 0.83em;
+  height: 0.83em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: radial-gradient(currentColor 0 34%, transparent 38%) center / 0 0 no-repeat;
+  transition: background-size 0.4s var(--ease);
+}
+.gcFreq button::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: var(--hi);
+  transform-origin: right;
+  transform: scaleX(0);
+  transition: transform 0.5s var(--ease);
+}
+.gcFreq button[aria-checked="true"] {
+  color: var(--hi);
+}
+.gcFreq button[aria-checked="true"]::before {
+  background-size: 100% 100%;
+}
+.gcFreq button[aria-checked="true"]::after,
+.gcFreq button:hover::after {
+  transform: scaleX(1);
+}
+.gcSums {
+  display: grid;
+  grid-template-columns: repeat(var(--num, 4), minmax(0, 1fr));
+  gap: 0.58em;
+}
+.gcSums button {
+  min-height: clamp(48px, 3.9cqw, 72px);
+  padding: 0.55em 0.2em;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  color: inherit;
+  font: inherit;
+  transition:
+    background-color 0.35s,
+    border-color 0.35s,
+    color 0.35s;
+}
+.gcSums button:hover {
+  border-color: currentColor;
+}
+.gcSums button[aria-checked="true"] {
+  border-color: var(--hi);
+  color: var(--hi);
+  background: color-mix(in srgb, var(--hi) 9%, transparent);
+}
+.gcNote {
+  font-size: 0.84em;
+  opacity: 0.82;
+  min-height: 1.45em;
+  animation: gcIn 0.48s var(--ease) both;
+}
+.gcCustom {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+.gcCustom input {
+  width: 8em;
+  background: #fff6;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 4px 4px 0 0;
+  padding: 0.55em;
+  text-align: center;
+  font: inherit;
+  color: inherit;
+}
+/* The dark pill of the header button. */
+.gcNext {
+  align-self: start;
+  display: inline-flex;
+  justify-content: center;
+  min-width: 11em;
+  min-height: 50px;
+  padding: 0.8em 2.2em;
+  border: 0;
+  border-radius: 3em;
+  background: var(--act);
+  color: white;
+  font: inherit;
+  font-weight: 430;
+  transition:
+    color 0.3s,
+    background-color 0.3s;
+}
+.gcNext:hover {
+  background: var(--inkAccent);
+}
+.gcSecure {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 0.77em;
+  color: color-mix(in srgb, currentColor 83%, transparent);
+}
+.gcReview {
+  display: grid;
+  gap: 1em;
+  justify-items: start;
+  padding-block: 1.2em;
+  border-block: 1px solid var(--rule);
+  animation: gcIn 0.45s var(--ease) both;
+}
+.gcReview strong {
+  font-size: 1.35em;
+  font-weight: inherit;
+}
+.gcBack {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  color: var(--hi);
+  font: inherit;
+}
+/* The picture stands in the arch, like the picture of the intro section. */
+.giftCardArt {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 26cqw, 460px);
+  aspect-ratio: 0.53;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--artBg, color-mix(in srgb, var(--paper) 70%, transparent));
+}
+.shape-rect .giftCardArt {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;
+}
+.giftCardArt img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.25s var(--ease);
+}
+.giftCardArt:hover img {
+  transform: scale(1.035);
+}
+.gcBadges {
+  list-style: none;
+  margin: 2em 0 0;
+  padding: 1.4em 0 0;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em 2.6em;
+  font-size: 0.86em;
+}
+.gcBadges li {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  max-width: 22em;
+}
+.gcBadges svg {
+  flex: none;
+  color: var(--hi);
+}
+.gcBadges span {
+  display: grid;
+}
+.gcBadges small {
+  opacity: 0.78;
+}
+@keyframes gcIn {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+@container (max-width: 760px) {
+  .giftCardBox {
+    grid-template-columns: 1fr;
+  }
+  .giftCardArt {
+    order: -1;
+    width: min(56cqw, 260px);
+  }
+  .shape-rect .giftCardArt {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+  }
+  .giftCardBox.m-bottom .giftCardArt {
+    order: 1;
+  }
+  .giftCardBox.m-hide .giftCardArt {
+    display: none;
+  }
+}
+@container (max-width: 420px) {
+  .gcSums {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gcNext {
+    align-self: stretch;
+  }
+}

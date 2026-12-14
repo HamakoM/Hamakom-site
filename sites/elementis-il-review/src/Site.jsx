@@ -6,6 +6,10 @@ const countries = Object.keys(dialCodes)
   .sort((a, b) => a.name.localeCompare(b.name, "he"));
 import Collection from "./Collection";
 import Donation from "./Donation";
+import GiftCard from "./GiftCard";
+import { ExtraWidget, extraTypes } from "./Extra";
+import { pageCss, classes, len } from "./styles";
+const L = (v) => len(v) ?? undefined;
 import React, {
   useState,
   useEffect,
@@ -31,7 +35,7 @@ import {
 } from "lucide-react";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
-const social={};
+const social = {};
 import {
   FaFacebook,
   FaInstagram,
@@ -50,11 +54,11 @@ function style(o) {
     textAlign: o.align || undefined,
     fontFamily: o.font || undefined,
     fontWeight: o.weight || undefined,
-    "--size": o.size ? o.size + "px" : undefined,
-    "--mob": o.mobileSize ? o.mobileSize + "px" : undefined,
-    "--gap": o.gap != null ? o.gap + "px" : undefined,
-    "--pad": o.padding != null ? o.padding + "px" : undefined,
-    "--max": o.width ? o.width + "px" : undefined,
+    "--size": L(o.size),
+    "--mob": L(o.mobileSize),
+    "--gap": L(o.gap),
+    "--pad": L(o.padding),
+    "--max": L(o.width),
     "--cols": o.columns || undefined,
   };
 }
@@ -264,7 +268,7 @@ function Inline({ w, info, finish }) {
 function Widget({ w, s }) {
   const [typing, write] = useState(false);
   const inline = ["text", "heading", "quote", "label"].includes(w.type);
-  const { editing, selected, inside, reduce } = useContext(C);
+  const { editing, selected, inside, reduce, site } = useContext(C);
   const info = { section: s.id, widget: w.id };
   const edit = editing
     ? {
@@ -286,7 +290,9 @@ function Widget({ w, s }) {
       }
     : {};
   const Tag =
-    { heading: "h2", text: "p", quote: "blockquote" }[w.type] || "div";
+    (w.type === "heading" && /^(h[1-6]|p|div)$/.test(w.tag || "") && w.tag) ||
+    { heading: "h2", text: "p", quote: "blockquote" }[w.type] ||
+    "div";
   let child;
   switch (w.type) {
     case "image":
@@ -296,11 +302,17 @@ function Widget({ w, s }) {
           loading="lazy"
           alt={w.alt || ""}
           style={{
-            height: w.height ? w.height + "px" : undefined,
+            height: L(w.height),
             objectPosition: w.position,
           }}
         />
       );
+      if (w.href)
+        child = (
+          <a href={link(w.href)} className="imageLink">
+            {child}
+          </a>
+        );
       break;
     case "video":
       child = (
@@ -308,7 +320,7 @@ function Widget({ w, s }) {
           key={w.src}
           poster={w.poster || undefined}
           src={w.src || null}
-          controls
+          controls={w.controls !== false}
           playsInline
           muted={!!w.autoplay}
           autoPlay={!!w.autoplay}
@@ -347,11 +359,18 @@ function Widget({ w, s }) {
     case "donation":
       child = <Donation key={String(w.monthlyFirst)} w={w} inside={inside} />;
       break;
+    case "donationCard":
+      child = <GiftCard key={String(w.monthlyFirst)} w={w} inside={inside} />;
+      break;
     case "form":
       child = <Form w={w} />;
       break;
     default:
-      child = <Mark text={w.text ?? w.title} />;
+      child = extraTypes.includes(w.type) ? (
+        <ExtraWidget w={w} site={site} editing={editing} link={link} />
+      ) : (
+        <Mark text={w.text ?? w.title} />
+      );
   }
   return (
     <Tag
@@ -362,18 +381,22 @@ function Widget({ w, s }) {
         " " +
         (selected === w.id ? "selected " : "") +
         (w.motion || "reveal") +
-        (w.hideMobile ? " hideMobile" : "")
+        (w.hideMobile ? " hideMobile" : "") +
+        (classes(w) ? " " + classes(w) : "")
       }
       style={{
         ...style(w),
         lineHeight: w.leading || undefined,
-        letterSpacing: w.spacing ? w.spacing + "px" : undefined,
-        padding: w.inset ? w.inset + "px" : undefined,
-        borderRadius: w.radius ? w.radius + "px" : undefined,
+        letterSpacing: L(w.spacing),
+        padding: L(w.inset),
+        borderRadius: L(w.radius),
         transitionDelay: w.delay ? w.delay + "ms" : undefined,
       }}
       {...edit}
     >
+      {w.anchor && w.type !== "card" && (
+        <span id={String(w.anchor)} className="anchor" />
+      )}
       {editing && typing ? (
         <Inline w={w} info={info} finish={() => write(false)} />
       ) : (
@@ -661,6 +684,7 @@ function Section({ s }) {
         s.reverse ? "reverse" : "",
         s.layout || "",
         s.hideMobile ? "hideMobile" : "",
+        classes(s),
       ].join(" ")}
       style={sectionStyle}
       {...edit}
@@ -882,9 +906,11 @@ function Contacts() {
     <div className="contacts">
       <span>{site.contact}</span>
       <a href={"mailto:" + site.email}>{site.email}</a>
-      {site.phone && <a dir="ltr" href={"tel:" + site.phone}>
-        {site.phone}
-      </a>}
+      {site.phone && (
+        <a dir="ltr" href={"tel:" + site.phone}>
+          {site.phone}
+        </a>
+      )}
     </div>
   );
 }
@@ -1056,7 +1082,12 @@ export default function Site({
   }
   const join =
     site.joinTarget && site.joinTarget !== "#join"
-      ? (site.joinTarget.startsWith("#") && !page.sections.some(s=>"#"+s.anchor===site.joinTarget&&!s.hidden)?"/":"")+link(site.joinTarget)
+      ? (site.joinTarget.startsWith("#") &&
+        !page.sections.some(
+          (s) => "#" + s.anchor === site.joinTarget && !s.hidden,
+        )
+          ? "/"
+          : "") + link(site.joinTarget)
       : page.sections.some((s) => s.anchor === "join" && !s.hidden)
         ? "#join"
         : "/#join";
@@ -1087,7 +1118,7 @@ export default function Site({
           .filter(Boolean)
           .join(" ")}
         style={{
-          "--bg": site.bg,
+          "--bg": page.bg || site.bg,
           "--fg": site.color,
           "--accent": site.accent,
           "--night": site.night,
@@ -1114,6 +1145,7 @@ export default function Site({
             <img alt="" src={site.logo} />
           </div>
         )}
+        <style>{pageCss(site, page)}</style>
         {site.showHeader && <Header join={join} />}
         <main>
           {page.sections

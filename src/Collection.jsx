@@ -1,3 +1,5 @@
+import { classes, len } from "./styles";
+const L = (v) => len(v) ?? undefined;
 import React, { useRef, useState, useEffect } from "react";
 import {
   ChevronLeft,
@@ -365,9 +367,9 @@ export default function Collection({
       style: {
         ...style(v),
         lineHeight: v.leading || undefined,
-        letterSpacing: v.spacing ? v.spacing + "px" : undefined,
-        padding: v.inset ? v.inset + "px" : undefined,
-        borderRadius: v.radius ? v.radius + "px" : undefined,
+        letterSpacing: L(v.spacing),
+        padding: L(v.inset),
+        borderRadius: L(v.radius),
         transitionDelay: v.delay ? v.delay + "ms" : undefined,
       },
       className:
@@ -375,6 +377,7 @@ export default function Collection({
         " entry " +
         (v.id === selected ? "selected " : "") +
         (v.hideMobile ? "hideMobile " : "") +
+        (classes(v) ? classes(v) + " " : "") +
         (v.motion || "reveal"),
       ...(editing && {
         ...drag(info),

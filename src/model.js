@@ -1,4 +1,4 @@
-import { donationDefaults, formDefaults, globals, groups } from "./fields.js";
+import { donationDefaults, giftCardDefaults, formDefaults, globals, groups } from "./fields.js";
 
 export const id = () => crypto.randomUUID();
 export const media = (i, ext = "jpeg") => "/media/" + i + "." + ext;
@@ -6,6 +6,8 @@ export const labels = {
   hero: "מסך פתיחה",
   donation: "תרומה",
   fundraiser: "אזור תרומות",
+  giftCard: "כרטיס תרומה",
+  donationCard: "כרטיס תרומה",
   card: "כרטיס",
   places: "מצגת יעדים",
   features: "מצגת תוכן",
@@ -44,6 +46,17 @@ export const labels = {
   label: "תווית",
   item: "פריט",
   slide: "שקף",
+  icon: "אייקון",
+  iconBox: "קופסת אייקון",
+  imageBox: "קופסת תמונה",
+  iconList: "רשימת אייקונים",
+  counter: "מונה מספרים",
+  progress: "פס התקדמות",
+  testimonial: "המלצה",
+  tabs: "לשוניות",
+  social: "רשתות חברתיות",
+  alert: "הודעה מודגשת",
+  rating: "דירוג כוכבים",
 };
 export const fonts = [
   "Plinko Fs",
@@ -55,6 +68,19 @@ export const fonts = [
   "Georgia",
 ];
 const homeText = "סיוע נפשי ראשוני לישראלים בחו״ל";
+// The star rating used to keep its star count in "scale", which is also the
+// general size key (Advanced > Transform), so a rating of 5 stars rendered at 5%.
+// Saved content is moved to "outOf" when the editor loads it (15.12.2026).
+export function migrate(site) {
+  for (const p of site?.pages || [])
+    for (const s of p.sections || [])
+      for (const w of s.widgets || [])
+        if (w.type === "rating" && w.outOf === undefined && w.scale !== undefined) {
+          w.outOf = w.scale;
+          delete w.scale;
+        }
+  return site;
+}
 export const widget = (type, opts = {}) => ({
   id: id(),
   type,
@@ -71,6 +97,7 @@ export const widget = (type, opts = {}) => ({
     },
     space: { height: 70 },
     donation: donationDefaults,
+    donationCard: { ...giftCardDefaults, badges: [] },
     card: {
       title: "כותרת חדשה",
       text: "תיאור הפריט",
@@ -100,6 +127,60 @@ export const widget = (type, opts = {}) => ({
       src: media(16),
       href: "/what-we-do",
     },
+    icon: { icon: "Heart", view: "default", href: "" },
+    iconBox: {
+      icon: "HandHeart",
+      title: "כותרת חדשה",
+      text: "תיאור קצר",
+      href: "",
+      iconPos: "top",
+    },
+    imageBox: {
+      src: media(14),
+      alt: "",
+      title: "כותרת חדשה",
+      text: "תיאור קצר",
+      href: "",
+      iconPos: "top",
+    },
+    iconList: {
+      icon: "Check",
+      items: [
+        { text: "פריט ראשון", href: "", icon: "" },
+        { text: "פריט שני", href: "", icon: "" },
+        { text: "פריט שלישי", href: "", icon: "" },
+      ],
+    },
+    counter: {
+      start: 0,
+      end: 100,
+      prefix: "",
+      suffix: "+",
+      title: "כותרת המונה",
+      duration: 2000,
+    },
+    progress: { title: "כותרת", percent: 70, showPercent: true, inner: "" },
+    testimonial: {
+      text: "כאן יופיע נוסח ההמלצה",
+      name: "שם מלא",
+      role: "תפקיד",
+      src: "",
+      layout: "center",
+    },
+    tabs: {
+      items: [
+        { title: "לשונית ראשונה", text: "תוכן הלשונית הראשונה" },
+        { title: "לשונית שנייה", text: "תוכן הלשונית השנייה" },
+      ],
+    },
+    social: { shape: "circle", items: [] },
+    alert: {
+      tone: "info",
+      title: "כותרת ההודעה",
+      text: "תוכן ההודעה",
+      dismiss: false,
+    },
+    rating: { value: 5, outOf: 5, title: "" },
   }[type] || {}),
   ...opts,
 });
@@ -128,6 +209,7 @@ export const section = (type, widgets, opts = {}) => ({
       gallery: [photo(21), photo(22)],
       grid: [],
       fundraiser: [widget("donation")],
+      giftCard: [widget("donationCard")],
       wide: [photo(14)],
       signup: [photo("/media/makom-4.jpg"), widget("form")],
       spotlight: [
@@ -183,6 +265,7 @@ export const section = (type, widgets, opts = {}) => ({
     split: { bg: "#1c332b", color: "#f8f5ee" },
     slides: { name: "מה אנחנו עושים", hint: "המשיכו לגלול" },
     grid: { columns: 1, padding: 70, gap: 24 },
+    giftCard: { padding: 110, padding_tablet: 80, padding_mobile: 48 },
   }[type],
   ...opts,
 });

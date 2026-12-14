@@ -13,6 +13,14 @@ function Canvas() {
     function receive(e) {
       if (e.origin !== location.origin || e.source !== parent) return;
       if (e.data.render) set(e.data.render);
+      if (e.data.replay)
+        setTimeout(() => {
+          const el = document.getElementById(e.data.replay);
+          if (!el) return;
+          el.classList.add("replay");
+          void el.offsetWidth;
+          setTimeout(() => el.classList.remove("replay"), 60);
+        }, 80);
       if (e.data.scroll)
         requestAnimationFrame(() =>
           document.getElementById(e.data.scroll)?.scrollIntoView({
