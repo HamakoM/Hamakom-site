@@ -84,36 +84,6 @@ test("access control, drafts, revisions, uploads, contacts and backup", async (t
   site.logo = url;
   site.name = "שינוי תוכן";
   assert.ok((await request("save", { site, version })).ok);
-  // A file whose first bytes do not match its type is refused.
-  const fake = new FormData();
-  fake.append("file", new Blob([Buffer.from("not a png")], { type: "image/png" }), "x.png");
-  assert.equal((await request("media", fake)).status, 415);
-  // Deleting: a file in use stays, an unused upload goes, site files cannot.
-  const spare = new FormData();
-  spare.append("file", new Blob([Buffer.from([255, 216, 255, 224])], { type: "image/jpeg" }), "y.jpg");
-  const second = (await (await request("media", spare)).json()).url;
-  assert.equal((await request("media/delete", { url })).status, 409);
-  assert.equal((await request("media/delete", { url: second })).status, 200);
-  assert.equal((await request("media/delete", { url: second })).status, 404);
-  assert.equal((await request("media/delete", { url: "/media/logo.svg" })).status, 400);
-  assert.ok(!(await read("media")).includes(second));
-  // A file larger than one request goes up in parts and comes back whole.
-  const big = Buffer.alloc(5 * 1024 * 1024 + 123, 7);
-  Buffer.from([0, 0, 0, 24, 102, 116, 121, 112, 105, 115, 111, 109]).copy(big);
-  assert.equal((await request("media/start", { type: "video/mp4", size: 151 * 1024 * 1024 })).status, 413);
-  const job = await (await request("media/start", { type: "video/mp4", size: big.length })).json();
-  for (let n = 0, at = 0; at < big.length; n++, at += job.part) {
-    const r = await fetch(base + "media/part?id=" + job.id + "&n=" + n, {
-      method: "POST",
-      headers: { cookie, "x-site": "editor", "content-type": "application/octet-stream" },
-      body: big.subarray(at, at + job.part),
-    });
-    assert.equal(r.status, 200);
-  }
-  const done = await (await request("media/finish", { id: job.id })).json();
-  const back = Buffer.from(await (await fetch(base.replace("/api/", "") + done.url)).arrayBuffer());
-  assert.ok(back.equals(big));
-  assert.equal((await request("media/delete", { url: done.url })).status, 200);
   assert.equal((await read("site")).name, orig);
   assert.equal((await read("draft")).site.name, site.name);
   assert.equal(

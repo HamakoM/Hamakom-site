@@ -4,3 +4,7 @@ work
 data
 *.zip
 .env
+server.log
+server.err
+sites/*/node_modules
+sites/*/dist

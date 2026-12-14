@@ -16,11 +16,6 @@ import {
   existsSync,
   readFileSync,
   unlinkSync,
-  openSync,
-  writeFileSync,
-  appendFileSync,
-  readSync,
-  closeSync,
 } from "node:fs";
 import { resolve } from "node:path";
 import { seed } from "./src/model.js";
@@ -246,96 +241,13 @@ api.post("/api/media", upload.single("file"), (req, res) => {
     "font/woff2": "woff2",
     "font/woff": "woff",
   }[f.mimetype];
-  if (!ext || sniff(f.path) !== ext) {
+  if (!ext) {
     unlinkSync(f.path);
     return res.sendStatus(415);
   }
   renameSync(f.path, f.path + "." + ext);
   res.json({ url: "/uploads/" + f.filename + "." + ext });
 });
-// Large files arrive in 4MB parts, the same way as on the hosted version.
-const mediaTypes = {
-  "image/png": "png",
-  "image/jpeg": "jpg",
-  "image/webp": "webp",
-  "image/gif": "gif",
-  "image/avif": "avif",
-  "video/mp4": "mp4",
-  "video/webm": "webm",
-  "font/woff2": "woff2",
-  "font/woff": "woff",
-};
-const PART = 4 * 1024 * 1024,
-  MAX = 150 * 1024 * 1024;
-const jobs = new Map();
-api.post("/api/media/start", (req, res) => {
-  const { type, size } = req.body || {};
-  const ext = mediaTypes[type];
-  if (!ext) return res.sendStatus(415);
-  if (!Number.isInteger(size) || size <= 0) return res.sendStatus(400);
-  if (size > MAX) return res.sendStatus(413);
-  const id = randomBytes(16).toString("hex");
-  const name = randomBytes(16).toString("hex");
-  jobs.set(id, { name, ext, size, parts: 0, got: 0 });
-  writeFileSync(files + "/" + name, "");
-  res.json({ id, part: PART });
-});
-api.post(
-  "/api/media/part",
-  express.raw({ type: "application/octet-stream", limit: PART }),
-  (req, res) => {
-    const job = jobs.get(String(req.query.id || ""));
-    if (!job) return res.sendStatus(404);
-    if (Number(req.query.n) !== job.parts) return res.sendStatus(409);
-    const data = req.body;
-    if (!Buffer.isBuffer(data) || !data.length || job.got + data.length > job.size)
-      return res.sendStatus(413);
-    appendFileSync(files + "/" + job.name, data);
-    job.parts++;
-    job.got += data.length;
-    res.json({ got: job.got });
-  },
-);
-api.post("/api/media/finish", (req, res) => {
-  const id = String(req.body?.id || "");
-  const job = jobs.get(id);
-  if (!job) return res.sendStatus(404);
-  jobs.delete(id);
-  const path = files + "/" + job.name;
-  if (job.got !== job.size || sniff(path) !== job.ext) {
-    unlinkSync(path);
-    return res.sendStatus(job.got !== job.size ? 400 : 415);
-  }
-  renameSync(path, path + "." + job.ext);
-  res.json({ url: "/uploads/" + job.name + "." + job.ext });
-});
-// Deletes an uploaded file. Files in use on the site or in the draft stay.
-api.post("/api/media/delete", (req, res) => {
-  const file = req.body?.url;
-  const m = /^\/uploads\/([a-f0-9]{32}\.[a-z0-9]+)$/.exec(file || "");
-  if (!m || !existsSync(files + "/" + m[1])) return res.sendStatus(m ? 404 : 400);
-  if (JSON.stringify([get("site"), get("draft")]).includes(file))
-    return res.sendStatus(409);
-  unlinkSync(files + "/" + m[1]);
-  res.json({ ok: true });
-});
-// The first bytes of a file must match the type it claims to be.
-function sniff(path) {
-  const b = Buffer.alloc(16);
-  const fd = openSync(path, "r");
-  readSync(fd, b, 0, 16, 0);
-  closeSync(fd);
-  const text = (from, to) => b.toString("latin1", from, to);
-  if (b[0] === 0x89 && text(1, 4) === "PNG") return "png";
-  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "jpg";
-  if (text(0, 4) === "GIF8") return "gif";
-  if (text(0, 4) === "RIFF" && text(8, 12) === "WEBP") return "webp";
-  if (text(4, 8) === "ftyp") return /^avi[fs]$/.test(text(8, 12)) ? "avif" : "mp4";
-  if (b[0] === 0x1a && b[1] === 0x45 && b[2] === 0xdf && b[3] === 0xa3) return "webm";
-  if (text(0, 4) === "wOF2") return "woff2";
-  if (text(0, 4) === "wOFF") return "woff";
-  return null;
-}
 api.get("/api/media", (_, res) =>
   res.json([
     ...[

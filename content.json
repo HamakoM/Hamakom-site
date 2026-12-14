@@ -84,13 +84,12 @@
               "text": "המקום · סיוע נפשי לישראלים בחו״ל"
             }
           ],
-          "poster": "/uploads/841b6497b7c96263430aacc9addb4493.jpg",
-          "video": "/uploads/25030a225e2d2ae9431d1195730f5dec.mp4",
+          "poster": "/media/makom-14.jpg",
+          "video": "/uploads/4f308a19b2b1bcd19e428e53e1d65a27.mp4",
           "shade": 15,
           "scroll": "גלו עוד בגלילה",
           "layout": "welcome",
-          "mobileVideo": "/uploads/d48e30e18664b1c013dc5ef8d171f3e5.mp4",
-          "mobilePoster": "/uploads/141a46d4d5415a8681dd837d727bb110.jpg"
+          "mobileVideo": ""
         },
         {
           "id": "675d54b7-5428-4e2b-a22c-8dc67fd0e508",
@@ -311,45 +310,6 @@
           "align": "center",
           "bg": "#1c332b",
           "color": "#ffffff"
-        },
-        {
-          "id": "1988a93d-204d-4462-b97d-ff3f7e0171b0",
-          "name": "כרטיס תרומה",
-          "type": "giftCard",
-          "widgets": [
-            {
-              "id": "0d31402b-0f65-4427-9cdc-805ec5947fa8",
-              "type": "donationCard",
-              "title": "תומכים במקום",
-              "text": "התמיכה שלכם מאפשרת לנו להיות שם בשבילם.",
-              "src": "/media/makom-3.jpg",
-              "alt": "מפגש קבוצתי בין ההרים",
-              "onceTitle": "תרומה חד-פעמית",
-              "monthlyTitle": "תרומה חודשית",
-              "monthlyFirst": false,
-              "onceCaption": "התמיכה שלכם עוזרת לנו להציע שיחות, סדנאות ומקום בטוח.",
-              "monthlyCaption": "תמיכה חודשית עוזרת לנו לשמור על רצף הפעילות במרחבים.",
-              "amounts": "280,560,840",
-              "monthlyAmounts": "70,140,280",
-              "currency": "₪",
-              "other": "אחר",
-              "customLabel": "סכום התרומה",
-              "impact": "תודה שבחרתם לתמוך בפעילות שלנו.",
-              "monthlyImpact": "תודה שבחרתם לתמוך בנו מדי חודש.",
-              "genericImpact": "תודה על כל תרומה",
-              "next": "הבא",
-              "secure": "הדגמה בלבד · ללא חיוב",
-              "back": "שינוי התרומה",
-              "unconfigured": "זו תצוגה מקדימה בלבד. התרומה לא נשלחה ולא בוצע חיוב.",
-              "artShape": "arch",
-              "artSide": "end",
-              "artMobile": "top",
-              "badges": []
-            }
-          ],
-          "padding": 110,
-          "padding_tablet": 80,
-          "padding_mobile": 48
         },
         {
           "id": "5be2ac2f-0b52-42e6-b2b1-0530550b3e46",

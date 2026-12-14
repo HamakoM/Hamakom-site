@@ -1,8 +1,6 @@
 import React, { useState } from "react";
 import { LockKeyhole, ArrowUpLeft, ChevronRight } from "lucide-react";
 import "./donation.css";
-import { len } from "./styles";
-const L = (v) => len(v) ?? undefined;
 
 export const parseAmounts = (value) =>
   [
@@ -46,7 +44,7 @@ export default function Donation({ w, inside }) {
         "--action": w.actionColor,
         "--tint": w.tint,
         "--soft": w.surface,
-        "--round": L(w.radius),
+        "--round": w.radius != null ? w.radius + "px" : undefined,
       }}
     >
       <picture className="giftImage">

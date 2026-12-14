@@ -9,7 +9,6 @@ import {
 } from "./fields";
 import {
   Heart,
-  HandCoins,
   Users,
   Newspaper,
   GalleryHorizontal,
@@ -72,45 +71,10 @@ import {
   Paintbrush,
   ExternalLink,
 } from "lucide-react";
-import { id, section, widget, fonts, labels, media, social, migrate } from "./model";
-import {
-  Shapes,
-  Sparkles,
-  ImagePlus,
-  ListChecks,
-  Hash,
-  Gauge,
-  MessageCircle,
-  Layers2,
-  Share2,
-  CircleAlert,
-  Star,
-  Search,
-  Clipboard,
-  ClipboardPaste,
-  RotateCcw,
-  SlidersHorizontal,
-} from "lucide-react";
-import {
-  Control,
-  Group,
-  typography,
-  colors as colorSpec,
-  backgroundSpec,
-  border as borderSpec,
-  shadows as shadowSpec,
-  effects as effectSpec,
-  widgetStyle,
-  sectionLayout,
-  advanced,
-  widgetContent,
-  styleKeys,
-} from "./controls";
-import { extraTypes } from "./Extra";
+import { id, section, widget, fonts, labels, media, social } from "./model";
 import "./admin.css";
 const blocks = {
   donation: Heart,
-  donationCard: HandCoins,
   heading: Heading,
   text: Text,
   image: Image,
@@ -123,21 +87,9 @@ const blocks = {
   divider: Minus,
   space: Space,
   label: Rows3,
-  icon: Shapes,
-  iconBox: Sparkles,
-  imageBox: ImagePlus,
-  iconList: ListChecks,
-  counter: Hash,
-  progress: Gauge,
-  testimonial: MessageCircle,
-  tabs: Layers2,
-  social: Share2,
-  alert: CircleAlert,
-  rating: Star,
 };
 const templates = {
   fundraiser: Heart,
-  giftCard: HandCoins,
   places: MapPin,
   features: PictureInPicture,
   carousel: GalleryHorizontal,
@@ -197,8 +149,8 @@ async function api(route, body) {
         422: "קובץ מדיה גדול מ־48MB. יש להקטין את הקובץ ולנסות שוב.",
         423: "מתבצע פרסום בחלון אחר. אפשר לנסות שוב בעוד רגע.",
         502: "לא התקבל אישור פרסום מהקישור החיצוני. השינויים עדיין בעורך. שמרו טיוטה ונסו שוב.",
-        413: "הקובץ גדול מ־150MB. אפשר לכווץ אותו ולנסות שוב.",
-        415: "סוג הקובץ לא נתמך או לא תואם לתוכן שלו. אפשר להעלות JPG, PNG, WEBP, GIF, AVIF, MP4, WEBM או פונט WOFF.",
+        413: "הקובץ גדול מדי",
+        415: "סוג קובץ לא נתמך",
         429: "יותר מדי ניסיונות, נסו בעוד דקה",
       }[r.status] || "הפעולה נכשלה, נסו שוב",
     );
@@ -311,85 +263,20 @@ function Library({ picker, close }) {
       : kind === "video"
         ? clip(u)
         : !font(u) && !clip(u) && !u.endsWith(".pdf");
-  const [progress, setProgress] = useState(null);
-  const HEAVY = 8 * 1024 * 1024;
-  // Files are sent in 4MB parts: the hosting accepts about 6MB per request,
-  // so one big request would fail. Up to 150MB in total.
-  async function send(file) {
-    const LIMIT = 150 * 1024 * 1024;
-    if (file.size > LIMIT)
-      throw new Error(
-        "הקובץ שוקל " +
-          Math.round(file.size / 1048576) +
-          "MB, והמגבלה היא 150MB. אפשר לכווץ אותו (למשל בייצוא מחדש באיכות נמוכה יותר) ולנסות שוב.",
-      );
-    const ext = file.name.split(".").pop().toLowerCase();
-    const type = file.type || { woff2: "font/woff2", woff: "font/woff" }[ext] || "";
-    const { id, part } = await api("media/start", { type, size: file.size });
-    for (let n = 0, at = 0; at < file.size; n++, at += part) {
-      const r = await fetch("/api/media/part?id=" + id + "&n=" + n, {
-        method: "POST",
-        headers: { "x-site": "editor", "Content-Type": "application/octet-stream" },
-        body: file.slice(at, at + part),
-      });
-      if (!r.ok)
-        throw new Error(
-          {
-            401: "יש להתחבר מחדש",
-            415: "סוג הקובץ לא תואם לתוכן שלו. אפשר להעלות JPG, PNG, WEBP, GIF, AVIF, MP4, WEBM או פונט WOFF.",
-          }[r.status] || "ההעלאה נקטעה באמצע. בדקו את החיבור ונסו שוב.",
-        );
-      setProgress(Math.min(100, Math.round(((at + part) / file.size) * 100)));
-    }
-    return api("media/finish", { id });
-  }
   async function upload(e) {
     const file = e.target.files[0];
-    e.target.value = "";
     if (!file) return;
+    const f = new FormData();
+    f.append("file", file);
     say("מעלה קובץ…");
-    setProgress(0);
     try {
-      const { url } = await send(file);
-      setProgress(null);
+      const { url } = await api("media", f);
       if (!valid(url)) return say("יש לבחור קובץ מהסוג המתאים");
       change(url);
-      // A heavy video still goes in, but the library stays open with advice.
-      if (file.type.startsWith("video/") && file.size > HEAVY)
-        return say(
-          "הסרטון עלה ונבחר, אבל הוא שוקל " +
-            Math.round(file.size / 1048576) +
-            "MB ולכן ייטען לאט אצל המבקרים, במיוחד בטלפון. מומלץ לדחוס אותו לפני הפרסום: ייצוא ברוחב 1280 פיקסלים, בלי קול, לקובץ של עד 8MB.",
-        );
       close();
     } catch (e) {
-      setProgress(null);
       say(e.message);
     }
-  }
-  async function remove(u) {
-    if (
-      !confirm(
-        "למחוק את הקובץ מהספרייה? אי אפשר לבטל את המחיקה. גרסאות ישנות שמשתמשות בו יציגו קובץ חסר.",
-      )
-    )
-      return;
-    const r = await fetch("/api/media/delete", {
-      method: "POST",
-      headers: { "x-site": "editor", "Content-Type": "application/json" },
-      body: JSON.stringify({ url: u }),
-    });
-    if (r.ok) {
-      set((list) => list.filter((x) => x !== u));
-      say("הקובץ נמחק");
-    } else
-      say(
-        {
-          409: "הקובץ בשימוש באתר או בטיוטה. יש להחליף אותו קודם ואז למחוק.",
-          404: "את הקובץ הזה אי אפשר למחוק: הוא חלק מהאתר עצמו.",
-          401: "יש להתחבר מחדש",
-        }[r.status] || "המחיקה נכשלה, נסו שוב",
-      );
   }
   return (
     <div className="scrim" onClick={close}>
@@ -414,22 +301,11 @@ function Library({ picker, close }) {
             onChange={upload}
           />
         </label>
-        {kind === "video" && (
-          <p className="uploadHint">
-            לסרטון רקע מומלץ קובץ של עד 8MB: רוחב 1280 פיקסלים ובלי קול. קובץ גדול יותר יעלה, אבל ייטען לאט אצל המבקרים.
-          </p>
-        )}
-        {progress !== null && (
-          <div className="uploadBar" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
-            <span style={{ width: progress + "%" }} />
-            <small>{progress}%</small>
-          </div>
-        )}
         <p>{message}</p>
         <div className="thumbs">
           {items.filter(valid).map((u) => (
-            <div className="thumb" key={u}>
             <button
+              key={u}
               title={u.split("/").pop()}
               onClick={() => {
                 change(u);
@@ -447,18 +323,6 @@ function Library({ picker, close }) {
                 <img loading="lazy" src={u} alt={u} />
               )}
             </button>
-            {/^\/uploads\/[a-f0-9]{32}\./.test(u) && (
-              <button
-                type="button"
-                className="thumbDelete"
-                title="מחיקת הקובץ"
-                aria-label="מחיקת הקובץ"
-                onClick={() => remove(u)}
-              >
-                <Trash2 size={15} />
-              </button>
-            )}
-            </div>
           ))}
         </div>
       </div>
@@ -565,11 +429,8 @@ function Editor() {
     [rows, list] = useState([]),
     [draft, mark] = useState(false),
     [collapsed, fold] = useState(false),
-    [design, paint] = useState("content"),
-    [query, search] = useState(""),
-    [frame, measure] = useState({ w: 0, h: 0 });
+    [design, paint] = useState(false);
   const iframe = useRef(),
-    stage = useRef(),
     past = useRef([]),
     future = useRef([]),
     version = useRef(0),
@@ -611,7 +472,6 @@ function Editor() {
   useEffect(() => {
     api("draft")
       .then((r) => {
-        migrate(r.site);
         set(r.site);
         setPublicUrl(r.publicUrl || "");
         saveState(r.site);
@@ -634,15 +494,6 @@ function Editor() {
       })
       .catch((e) => say(e.message));
   }, []);
-  useEffect(() => {
-    const el = stage.current;
-    if (!el) return;
-    const ro = new ResizeObserver(([e]) =>
-      measure({ w: e.contentRect.width, h: e.contentRect.height }),
-    );
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, [!!site]);
   useEffect(() => {
     if (!["history", "inbox"].includes(tab)) return;
     list([]);
@@ -680,7 +531,7 @@ function Editor() {
   function focus(section, widget, scroll = true) {
     select({ section, widget });
     go("edit");
-    paint("content");
+    paint(false);
     fold(false);
     if (scroll) setTimeout(() => post({ scroll: widget || section }), 90);
   }
@@ -698,55 +549,20 @@ function Editor() {
     commit(next, key);
   }
   function change(target, key, value) {
-    const patch = typeof key === "object" ? key : { [key]: value };
     update((p, sec, wid, all) => {
       const x =
         target === site ? all : target === page ? p : target === w ? wid : sec;
-      const apply = (o) => {
-        for (const [k, v] of Object.entries(patch))
-          if (v === undefined) delete o[k];
-          else o[k] = v;
-      };
-      apply(x);
-      if (sec?.sync && (x === sec || x === wid) && !("sync" in patch)) {
+      x[key] = value;
+      if (sec?.sync && (x === sec || x === wid) && key !== "sync") {
         for (const page of all.pages)
           for (const part of page.sections) {
             if (part === sec || part.sync !== sec.sync) continue;
             const dest =
               x === sec ? part : part.widgets[sec.widgets.indexOf(wid)];
-            if (dest && dest.type === x.type) apply(dest);
+            if (dest && dest.type === x.type) dest[key] = value;
           }
       }
-    }, target.id + Object.keys(patch).join());
-    if (["motion", "animDur", "delay"].some((k) => k in patch) && target.id)
-      setTimeout(() => post({ replay: target.id }), 160);
-  }
-  function copyStyle() {
-    const picked = Object.fromEntries(
-      styleKeys.filter((k) => obj[k] !== undefined).map((k) => [k, obj[k]]),
-    );
-    try {
-      localStorage.setItem("makom-style", JSON.stringify(picked));
-      toast("העיצוב הועתק. אפשר להדביק אותו על רכיב אחר");
-    } catch {
-      toast("לא הצלחתי להעתיק את העיצוב");
-    }
-  }
-  function pasteStyle() {
-    try {
-      const picked = JSON.parse(localStorage.getItem("makom-style") || "null");
-      if (!picked) return toast("עדיין לא הועתק עיצוב");
-      const patch = Object.fromEntries(styleKeys.map((k) => [k, picked[k]]));
-      change(obj, patch);
-      toast("העיצוב הודבק");
-    } catch {
-      toast("לא הצלחתי להדביק את העיצוב");
-    }
-  }
-  function resetStyle() {
-    if (!confirm("לאפס את כל הגדרות העיצוב והמתקדם של הרכיב?")) return;
-    change(obj, Object.fromEntries(styleKeys.map((k) => [k, undefined])));
-    toast("העיצוב אופס. אפשר לבטל עם Ctrl+Z");
+    }, target.id + key);
   }
   async function save(publish) {
     if (busy) return;
@@ -1000,10 +816,6 @@ function Editor() {
             onClick={() => arrange(action, target)}
           />
         ))}
-        <span className="sep" />
-        <Icon I={Clipboard} title="העתקת עיצוב" onClick={copyStyle} />
-        <Icon I={ClipboardPaste} title="הדבקת עיצוב" onClick={pasteStyle} />
-        <Icon I={RotateCcw} title="איפוס עיצוב" onClick={resetStyle} />
       </div>
     );
   }
@@ -1060,15 +872,9 @@ function Editor() {
     );
   }
   function tools(group, types) {
-    const q = query.trim();
-    const shown = Object.entries(types).filter(
-      ([type]) =>
-        !q || (type === "grid" ? "סקשן ריק" : labels[type] || "").includes(q),
-    );
-    if (!shown.length) return <p>לא נמצא רכיב בשם הזה</p>;
     return (
       <div className="choices">
-        {shown.map(([type, I]) => (
+        {Object.entries(types).map(([type, I]) => (
           <button
             key={type}
             {...drag({ type, group })}
@@ -1083,77 +889,10 @@ function Editor() {
       </div>
     );
   }
-  const ctl = (spec, target = obj) => (
-    <Control
-      key={spec[0]}
-      spec={spec}
-      obj={target}
-      change={(k, v) => change(target, k, v)}
-      device={device}
-      setDevice={size}
-      pick={pick}
-      defaults={target.type === "form" ? formDefaults : {}}
-    />
-  );
-  function styleTab() {
-    const own = w && widgetStyle(w);
-    return (
-      <>
-        {own && (
-          <Group title={own[0]} open>
-            {own[1].map((spec) => ctl(spec))}
-          </Group>
-        )}
-        {!w && (
-          <Group title="פריסה" open>
-            {sectionLayout(s).map((spec) => ctl(spec))}
-          </Group>
-        )}
-        <Group title="טיפוגרפיה" open={!own && !!w}>
-          {typography(fontList, !!w).map((spec) => ctl(spec))}
-        </Group>
-        <Group title="צבעים">{colorSpec.map((spec) => ctl(spec))}</Group>
-        <Group title="רקע">{backgroundSpec(obj, !w).map((spec) => ctl(spec))}</Group>
-        <Group title="מסגרת ופינות">{borderSpec.map((spec) => ctl(spec))}</Group>
-        <Group title="צללים">{shadowSpec.map((spec) => ctl(spec))}</Group>
-        <Group title="אפקטים ופילטרים">{effectSpec.map((spec) => ctl(spec))}</Group>
-        <p>
-          ערכים עם סמלי מכשיר נשמרים לכל מכשיר בנפרד. בחרו מכשיר ורואים את
-          השינוי מיד בתצוגה.
-        </p>
-      </>
-    );
-  }
-  function advancedTab() {
-    const a = advanced(obj, !!w);
-    return (
-      <>
-        <Group title="ריווח" open>
-          {a.spacing.map((spec) => ctl(spec))}
-        </Group>
-        <Group title="גודל ומיקום">{a.size.map((spec) => ctl(spec))}</Group>
-        <Group title="אפקטי תנועה">{a.motion.map((spec) => ctl(spec))}</Group>
-        <Group title="שינוי צורה">{a.transform.map((spec) => ctl(spec))}</Group>
-        <Group title="רספונסיביות">{a.responsive.map((spec) => ctl(spec))}</Group>
-        <Group title="מזהה ומחלקות">{a.attrs.map((spec) => ctl(spec))}</Group>
-        <Group title="CSS מותאם">{a.css.map((spec) => ctl(spec))}</Group>
-      </>
-    );
-  }
   function panel() {
     if (tab === "add")
       return (
         <>
-          <label className="searchBox">
-            <Search size={16} />
-            <input
-              type="search"
-              value={query}
-              placeholder="חיפוש רכיב"
-              aria-label="חיפוש רכיב"
-              onChange={(e) => search(e.target.value)}
-            />
-          </label>
           <h3>הוספת סקשן</h3>
           {tools("section", templates)}
           <h3>וידג׳טים</h3>
@@ -1222,17 +961,6 @@ function Editor() {
               change={(v) => change(site, key, v)}
             />
           ))}
-          <h3>CSS לכל האתר</h3>
-          {ctl(
-            [
-              "customCss",
-              "CSS מותאם לכל העמודים",
-              "code",
-              null,
-              { hint: ".website h2 { letter-spacing: 0; }" },
-            ],
-            site,
-          )}
           <a href="/api/source" className="secondary">
             <Download size={15} />
             הורדת קוד המקור והאתר שפורסם
@@ -1319,11 +1047,6 @@ function Editor() {
           {field(page, "menu", "הצגה בתפריט", "check")}
           {field(page, "nav", "הצגה בניווט העליון", "check")}
           {field(page, "image", "תמונה בתפריט", "image")}
-          {field(page, "bg", "צבע רקע לעמוד", "color")}
-          {ctl(
-            ["customCss", "CSS מותאם לעמוד הזה", "code", null, {}],
-            page,
-          )}
           {page.slug && page.slug !== "privacy-terms" && (
             <button
               className="secondary"
@@ -1374,7 +1097,6 @@ function Editor() {
                   onClick={async () => {
                     const r = await api("history/" + id);
                     if (r) {
-                      migrate(r);
                       commit(r);
                       swap(r.pages[0]);
                       toast("הגרסה נטענה לעורך");
@@ -1450,26 +1172,86 @@ function Editor() {
         </button>
         <h3>עריכת {labels[obj.type]}</h3>
         {controls(obj)}
-        <div className="switch three">
-          {[
-            ["content", Pencil, "תוכן"],
-            ["style", Paintbrush, "עיצוב"],
-            ["advanced", SlidersHorizontal, "מתקדם"],
-          ].map(([key, I, title]) => (
-            <button
-              key={key}
-              className={design === key ? "chosen" : ""}
-              onClick={() => paint(key)}
-            >
-              <I size={15} />
-              {title}
-            </button>
-          ))}
+        <div className="switch">
+          <button
+            className={!design ? "chosen" : ""}
+            onClick={() => paint(false)}
+          >
+            <Pencil size={15} />
+            תוכן
+          </button>
+          <button
+            className={design ? "chosen" : ""}
+            onClick={() => paint(true)}
+          >
+            <Paintbrush size={15} />
+            עיצוב
+          </button>
         </div>
-        {design === "style" ? (
-          styleTab()
-        ) : design === "advanced" ? (
-          advancedTab()
+        {design ? (
+          <>
+            {f("color", "צבע טקסט", "color")}
+            {f("bg", "צבע רקע", "color")}
+            {f("font", "פונט", "select", fontList)}
+            {f("weight", "משקל", "select", {
+              "": "אוטומטי",
+              100: "דק מאוד",
+              200: "דק",
+              300: "קל",
+              400: "רגיל",
+              500: "בינוני",
+              600: "מודגש למחצה",
+              700: "מודגש",
+              800: "כבד",
+            })}
+            {f("align", "יישור", "select", {
+              "": "אוטומטי",
+              right: "ימין",
+              center: "מרכז",
+              left: "שמאל",
+            })}
+            {w ? (
+              <>
+                {f("size", "גודל במחשב (px)", "number")}
+                {f("mobileSize", "גודל בנייד (px)", "number")}
+                {f("motion", "אנימציית כניסה", "select", {
+                  "": "עלייה",
+                  fade: "עמעום",
+                  zoom: "הגדלה",
+                  none: "ללא",
+                })}
+              </>
+            ) : (
+              <>
+                {s.type === "hero" ? (
+                  f("shade", "הכהיית רקע (%)", "number", null, 0, 100)
+                ) : (
+                  <>
+                    {f("padding", "ריווח אנכי (px)", "number")}
+                    {f("gap", "מרווח בין רכיבים (px)", "number")}
+                    {f("width", "רוחב מרבי (px)", "number")}
+                  </>
+                )}
+              </>
+            )}
+            {w && (
+              <>
+                {f("leading", "גובה שורה", "number")}
+                {f("spacing", "ריווח אותיות (px)", "number")}
+                {f("inset", "ריפוד פנימי (px)", "number")}
+                {f("radius", "עיגול פינות (px)", "number")}
+                {f("delay", "עיכוב אנימציה במ״ש", "number")}
+              </>
+            )}
+            {w?.type === "donation" && (
+              <>
+                {f("actionColor", "צבע הפעולה הראשית", "color")}
+                {f("surface", "משטח הטופס", "color")}
+                {f("tint", "צבע הדגשה ובחירה", "color")}
+              </>
+            )}
+            {f("hideMobile", "הסתרה בנייד", "check")}
+          </>
         ) : w ? (
           <>
             {s.sync && (
@@ -1478,25 +1260,11 @@ function Editor() {
                 הסקשן.
               </p>
             )}
-            {widgetContent(w)?.map((spec) => ctl(spec))}
-            {!extraTypes.includes(w.type) && w.type !== "donationCard" && (
-              <>
             {"title" in w && f("title", "כותרת")}
             {"text" in w && f("text", "טקסט", "area")}
             {w.type === "heading" && (
               <p>להדגשה בצבע השתמשו ב־*מילים מודגשות*</p>
             )}
-            {w.type === "heading" &&
-              f("tag", "תגית HTML", "select", {
-                "": "H2 (ברירת מחדל)",
-                h1: "H1",
-                h3: "H3",
-                h4: "H4",
-                h5: "H5",
-                h6: "H6",
-                p: "פסקה",
-                div: "div",
-              })}
             {"src" in w &&
               f(
                 "src",
@@ -1504,8 +1272,7 @@ function Editor() {
                 w.type === "video" ? "video" : "image",
               )}
             {"alt" in w && f("alt", "טקסט חלופי")}
-            {("href" in w || w.type === "image") &&
-              f("href", "קישור לעמוד, כתובת או #עוגן")}
+            {"href" in w && f("href", "קישור לעמוד, כתובת או #עוגן")}
             {"autoplay" in w &&
               f("autoplay", "ניגון אוטומטי מושתק בלולאה", "check")}
             {"duration" in w &&
@@ -1524,14 +1291,6 @@ function Editor() {
               </>
             )}
             {w.type === "video" && f("poster", "תמונת פתיחה", "image")}
-            {w.type === "video" && (
-              <Field
-                type="check"
-                label="הצגת פקדי הנגן"
-                value={w.controls !== false}
-                change={(v) => change(w, "controls", v)}
-              />
-            )}
             {w.type === "image" &&
               f("position", "מיקום חיתוך", "select", {
                 "": "מרכז",
@@ -1559,8 +1318,6 @@ function Editor() {
                 {f("topics", "תחומי עניין מופרדים בפסיקים", "area")}
                 {f("button", "טקסט כפתור")}
                 {Object.entries(formFields).map(([k, args]) => f(k, ...args))}
-              </>
-            )}
               </>
             )}
           </>
@@ -1757,38 +1514,14 @@ function Editor() {
             </div>
           </aside>
         )}
-        <div className="canvas" ref={stage}>
-          {(() => {
-            const desk =
-              device === "100%" && frame.w >= 640 && frame.w < 1280;
-            const scale = desk ? frame.w / 1280 : 1;
-            return (
-              <>
-                <iframe
-                  title="תצוגת האתר"
-                  src="/canvas"
-                  ref={iframe}
-                  className={desk ? "scaled" : ""}
-                  style={
-                    desk
-                      ? {
-                          width: 1280,
-                          height: frame.h / scale,
-                          transform: "scale(" + scale + ")",
-                        }
-                      : { width: device }
-                  }
-                  onLoad={render}
-                />
-                {desk && (
-                  <small className="zoomNote">
-                    תצוגת מחשב ברוחב 1280 פיקסלים, מוקטנת ל־
-                    {Math.round(scale * 100)}%
-                  </small>
-                )}
-              </>
-            );
-          })()}
+        <div className="canvas">
+          <iframe
+            title="תצוגת האתר"
+            src="/canvas"
+            ref={iframe}
+            style={{ width: device }}
+            onLoad={render}
+          />
         </div>
       </div>
       {picker && <Library picker={picker} close={() => pick(null)} />}
