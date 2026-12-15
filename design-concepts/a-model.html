@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>המודל, עמותת המקום · עמוד פנימי בעיצוב א</title>
+<meta name="description" content="ארבע תחנות על השביל: קהילה, סדנאות וקבוצות, שיחה אחד על אחד והמשך הדרך. הדגמת עמוד פנימי בעיצוב א: המסע.">
+<meta name="theme-color" content="#212D27">
+<link rel="stylesheet" href="assets/shared.css">
+<style>
+  /* ===== כותרת ===== */
+  .hd { position: fixed; inset: 0 0 auto 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 18px var(--gutter); transition: background .4s, padding .4s, backdrop-filter .4s; }
+  .hd.solid { background: rgba(33, 45, 39, .86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); padding-block: 10px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand img { height: 54px; width: auto; transition: height .4s; }
+  .hd.solid .brand img { height: 44px; }
+  .brand b { font-size: 26px; font-weight: 600; }
+  .hd nav { display: flex; align-items: center; gap: 30px; font-size: 16px; }
+  .hd nav a:not(.btn) { opacity: .9; position: relative; }
+  .hd nav a:not(.btn)::after { content: ""; position: absolute; inset: auto 0 -6px 0; height: 1px; background: currentColor; transform: scaleX(0); transition: transform .35s var(--ease); }
+  .hd nav a:not(.btn):hover::after, .hd nav a[aria-current="page"]::after { transform: scaleX(1); }
+
+  /* ===== פתיחת העמוד ===== */
+  .intro { position: relative; min-height: 78svh; padding: 150px var(--gutter) clamp(36px, 6svh, 64px); display: grid; align-content: end; gap: 26px; overflow: hidden; }
+  .intro .crumb { position: absolute; top: 118px; inset-inline: var(--gutter); display: flex; justify-content: space-between; gap: 20px; }
+  .intro h1 { font-size: min(15vw, 24svh); font-weight: 200; line-height: .86; letter-spacing: -.05em; }
+  .intro h1 em { font-style: normal; font-weight: 700; color: var(--sand); }
+  .intro .row { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; }
+  .intro p { font-size: clamp(19px, 1.7vw, 26px); max-width: 28ch; font-weight: 400; }
+  .intro .stamp { color: var(--sand); }
+
+  /* ===== הסיפור: קפסולה מתחלפת לאורך העמוד ===== */
+  .story { position: relative; }
+  .win-wrap { position: absolute; inset: 0; z-index: 6; pointer-events: none; display: flex; justify-content: flex-end; padding-inline-end: var(--gutter); }
+  .swin { position: sticky; top: 13svh; align-self: flex-start; width: min(31vw, 500px); height: 74svh; border-radius: 999px; overflow: hidden; border: 1px solid rgba(244, 239, 227, .5); box-shadow: 0 30px 90px -30px rgba(0, 0, 0, .55); }
+  .swin img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.08); transition: opacity 1s var(--ease), transform 1.6s var(--ease); }
+  .swin img.on { opacity: 1; transform: none; }
+  .swin::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(33, 45, 39, .6)); }
+  .swin .cap { position: absolute; z-index: 3; inset: auto 0 22px 0; text-align: center; font-size: 14px; letter-spacing: .16em; color: var(--on-dark); }
+  .stn { position: relative; min-height: 100svh; padding: clamp(80px, 14svh, 150px) var(--gutter); display: flex; align-items: center; }
+  .stn .cin { max-width: calc(100% - min(31vw, 500px) - 70px); }
+  .stn .no { font-size: clamp(90px, 13vw, 220px); font-weight: 100; line-height: .8; letter-spacing: -.05em; color: transparent; -webkit-text-stroke: 1.2px var(--sc); direction: ltr; text-align: end; width: fit-content; }
+  .stn .ic { width: 46px; height: 46px; stroke: currentColor; fill: none; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; margin-top: 26px; opacity: .85; }
+  .stn h2 { font-size: clamp(60px, 10.6vw, 190px); font-weight: 200; line-height: .9; letter-spacing: -.045em; margin-top: 14px; }
+  .stn h2 em { font-style: normal; font-weight: 700; }
+  .stn .lead { font-size: clamp(20px, 1.8vw, 28px); font-weight: 400; max-width: 28ch; margin-top: 24px; line-height: 1.45; }
+  .stn .pill { margin-top: 28px; display: inline-flex; padding: 10px 22px; border-radius: 999px; font-weight: 500; font-size: 16px; }
+  .stn .inl { display: none; }
+  .s1 { color: var(--ink); --sc: var(--ink); } .s1 .pill { background: var(--ink); color: var(--sand); } .s1 h2 em { color: var(--brown); }
+  .s2 { color: var(--on-dark); --sc: var(--on-dark); } .s2 .pill { background: var(--sand); color: var(--ink); } .s2 h2 em { color: var(--sand); }
+  .s3 { color: var(--ink); --sc: var(--ink); } .s3 .pill { background: var(--ink); color: var(--sand); } .s3 h2 em { color: var(--brown); }
+  .s4 { color: var(--on-dark); --sc: var(--on-dark); } .s4 .pill { background: var(--terra); color: #fff; } .s4 h2 em { color: var(--sand); }
+
+  /* ===== סיום ===== */
+  .outro { padding: clamp(90px, 12vw, 190px) var(--gutter); overflow: hidden; }
+  .outro h2 { font-size: clamp(70px, 14vw, 250px); font-weight: 200; line-height: .84; letter-spacing: -.05em; }
+  .outro h2 em { font-style: normal; font-weight: 700; display: block; color: var(--sand); }
+  .outro .act { margin-top: clamp(28px, 4vw, 56px); display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .outro p { font-size: clamp(18px, 1.6vw, 24px); max-width: 28ch; margin-bottom: 24px; font-weight: 400; }
+  .foot { padding: 22px var(--gutter) 90px; border-top: 1px solid var(--line-d); display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 16px; background: var(--ink); }
+
+  @media (prefers-reduced-motion: reduce) { .swin img { transition: none; } }
+
+  @media (max-width: 860px) {
+    .hd nav a:not(.btn) { display: none; }
+    .brand b { font-size: 22px; } .brand img { height: 36px; }
+    .intro { min-height: 86svh; }
+    .intro h1 { font-size: 22vw; }
+    .intro .stamp { display: none; }
+    .win-wrap { display: none; }
+    .stn { min-height: 0; padding-block: 90px; }
+    .stn .cin { max-width: none; }
+    .stn .no { font-size: 80px; }
+    .stn h2 { font-size: 18vw; }
+    .stn .inl { display: block; width: 62vw; max-width: 290px; aspect-ratio: 3/5; border-radius: 999px; overflow: hidden; margin: 28px 0 0; }
+    .stn .inl img { width: 100%; height: 100%; object-fit: cover; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דלגו לתוכן</a>
+
+<header class="hd" id="hd">
+  <a class="brand" href="a-masa.html" aria-label="המקום, לדף הבית"><img src="assets/logo-h-dark.png" alt="המקום" width="164" height="48"></a>
+  <nav aria-label="ראשי">
+    <a href="a-model.html" aria-current="page">המודל</a><a href="a-masa.html#research">המחקר</a><a href="a-masa.html#who">שותפים</a><a href="a-masa.html#contact">צרו קשר</a><a href="#" lang="en" hreflang="en">English</a>
+    <a class="btn btn-terra btn-sm" href="a-masa.html#donate">לתרומה</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="intro bg-ink grain" aria-label="פתיחת העמוד">
+    <div class="crumb tag"><span>דף הבית / המודל</span><span>ארבע תחנות על השביל</span></div>
+    <h1>ארבע<br>תחנות<em>.</em></h1>
+    <div class="row">
+      <p>אחת אחרי השנייה, לפי מה שכל צעיר צריך.</p>
+      <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c1" d="M15 60 A45 45 0 1 1 105 60 A45 45 0 1 1 15 60"/></defs><g class="spin"><text><textPath href="#c1" textLength="276" lengthAdjust="spacing">המקום · מרחב לסיוע · הודו · תאילנד · </textPath></text></g><path d="M60 38a12 12 0 0 1 12 12v20a12 12 0 0 1-24 0V50a12 12 0 0 1 12-12z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M50 62l6-6 4 4 5-8 5 10" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+    </div>
+  </section>
+
+  <div class="story" id="story">
+    <div class="win-wrap" aria-hidden="true"><div class="swin">
+      <img class="on" data-c="1" src="assets/s16.jpg" alt="">
+      <img data-c="2" src="assets/s28.jpg" alt="">
+      <img data-c="3" src="assets/s20.jpg" alt="">
+      <img data-c="4" src="assets/s12.jpg" alt="">
+      <span class="cap tag" id="swcap">תחנה 01 · קהילה</span>
+    </div></div>
+
+    <section class="stn s1 bg-sand grain" data-c="1" aria-label="תחנה 1, קהילה">
+      <div class="cin">
+        <div class="no rv">01</div>
+        <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><path d="M4 42 18 20l9 13 6-9 15 18z"/></svg>
+        <h2 class="rv">קהילה<em>.</em></h2>
+        <div class="inl"><img src="assets/s16.jpg" alt="חלל קהילתי פתוח עם כריות ושולחנות נמוכים"></div>
+        <p class="lead rv">מרחב פתוח שבא אליו מי שרוצה, בלי לקבוע מראש.</p>
+        <span class="pill rv">מעל 16,000 ביקורים</span>
+      </div>
+    </section>
+
+    <section class="stn s2 bg-green grain" data-c="2" aria-label="תחנה 2, סדנאות וקבוצות">
+      <div class="cin">
+        <div class="no rv">02</div>
+        <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><circle cx="19" cy="20" r="7"/><circle cx="35" cy="22" r="6"/><path d="M6 44c1-9 7-13 13-13s12 4 13 13M30 33c7-1 13 3 14 11"/></svg>
+        <h2 class="rv">סדנאות<br>וקבוצות<em>.</em></h2>
+        <div class="inl"><img src="assets/s28.jpg" alt="צעירים יושבים יחד בקבוצה"></div>
+        <p class="lead rv">מפגשים קבוצתיים לעיבוד ולחיבור בין אנשים.</p>
+        <span class="pill rv">מעל 9,000 משתתפים</span>
+      </div>
+    </section>
+
+    <section class="stn s3 bg-sand grain" data-c="3" aria-label="תחנה 3, שיחה אחד על אחד">
+      <div class="cin">
+        <div class="no rv">03</div>
+        <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><path d="M8 40V14h36v20H22z"/></svg>
+        <h2 class="rv">שיחה<br>אחד על אחד<em>.</em></h2>
+        <div class="inl"><img src="assets/s20.jpg" alt="שתי שיחות פנים אל פנים"></div>
+        <p class="lead rv">שיחה אישית עם איש מקצוע, כשצריך מישהו שמקשיב.</p>
+        <span class="pill rv">מעל 950 שיחות</span>
+      </div>
+    </section>
+
+    <section class="stn s4 bg-ink grain" data-c="4" aria-label="תחנה 4, המשך הדרך">
+      <div class="cin">
+        <div class="no rv">04</div>
+        <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><path d="M10 26h30M30 14l12 12-12 12"/></svg>
+        <h2 class="rv">המשך<br>הדרך<em>.</em></h2>
+        <div class="inl"><img src="assets/s12.jpg" alt="שביל בין עצים"></div>
+        <p class="lead rv">חיבור להמשך טיפול, כשהוא נחוץ, בהודו או בבית.</p>
+        <span class="pill rv">מעל 200 הפניות</span>
+      </div>
+    </section>
+  </div>
+
+  <section class="outro bg-fire grain" aria-label="להיות חלק">
+    <h2 class="rv">מרחב<em>שנשאר פתוח.</em></h2>
+    <div class="act rv">
+      <div><p>כל תרומה, גדולה או קטנה, שומרת על המרחב פתוח.</p><a class="btn btn-terra" href="a-masa.html#donate">לתרומה חודשית <span class="arr"></span></a></div>
+      <a class="btn btn-line" href="a-masa.html#contact">אנחנו קרן או חברה</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><span>עמותת "המקום, לריפוי, רעות וצמיחה בישראל" (ע"ר) 580808061</span><span><a href="#">נגישות</a> · <a href="#">פרטיות</a> · <a href="#" lang="en" hreflang="en">English</a></span></footer>
+
+<nav class="switch" aria-label="גרסאות עיצוב"><b>הדגמה</b><a href="a-masa.html">א · המסע</a><a href="a-model.html" aria-current="page">א · עמוד פנימי</a><a href="b-kupsa.html">ב · הקפסולה</a><a href="c-truma.html">ג · תרומה בחזית</a></nav>
+
+<script src="assets/shared.js"></script>
+<script>
+(function () {
+  const hd = document.getElementById("hd");
+  const onScroll = () => hd.classList.toggle("solid", scrollY > 40);
+  onScroll(); addEventListener("scroll", onScroll, { passive: true });
+
+  // הקפסולה: מחליפה תמונה וכיתוב לפי התחנה שבמסך
+  const story = document.getElementById("story"), imgs = story.querySelectorAll(".swin img"), cap = document.getElementById("swcap");
+  const names = { 1: "קהילה", 2: "סדנאות וקבוצות", 3: "שיחה אחד על אחד", 4: "המשך הדרך" };
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const c = e.target.dataset.c;
+    imgs.forEach((i) => i.classList.toggle("on", i.dataset.c === c));
+    cap.textContent = "תחנה 0" + c + " · " + names[c];
+  }), { rootMargin: "-45% 0px -45% 0px" });
+  story.querySelectorAll(".stn").forEach((s) => io.observe(s));
+})();
+</script>
+</body>
+</html>
